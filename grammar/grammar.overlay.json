@@ -45,6 +45,9 @@
       "themetools": "ixmaps-gl: the right-click tool bar (tune / edit / config), on by default as flat's context menu; its code, ixmaps-gl-tools.js, loads on the first right-click — false turns it off, a string is the add-on's URL (not flat's tools option, the pan/info toggle button)"
     },
     "optionsKeys": {
+      "pitch": "ixmaps-gl: the initial tilt in degrees (0-85; raises MapLibre's maxPitch); .view({pitch}) wins",
+      "bearing": "ixmaps-gl: the initial rotation in degrees; .view({bearing}) wins",
+      "camerahash": "ixmaps-gl: true (or a hash key) keeps the camera in the URL hash, #cam=lat,lng,zoom,pitch,bearing; read at build (wins over view) and on hashchange, written on moveend; off by default",
       "splash": "ixmaps-gl: false disables the loading splash",
       "splashText": "ixmaps-gl: loading splash text",
       "validate": "ixmaps-gl: opt-in grammar validation (true, or a validator module URL)",
@@ -74,6 +77,7 @@
       "cameraPath": "ixmaps-gl: ixmaps.map().cameraPath(keyframes, options) flies the camera through keyframes on a smooth curve",
       "cameraOrbit": "ixmaps-gl: ixmaps.map().cameraOrbit(options), the orbit preset of cameraPath",
       "getCamera": "ixmaps-gl: the current camera (center, zoom, pitch, bearing) as a cameraPath keyframe",
+      "setCamera": "ixmaps-gl: ixmaps.map().setCamera(camera, {duration}) sets the camera from a (partial) {center, zoom, pitch, bearing}; a jump, or one eased move with duration",
       "getMapOptions": "ixmaps-gl: a copy of the map's options and engine options"
     },
     "runtimeApi": {
