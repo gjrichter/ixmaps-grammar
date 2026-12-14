@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><body><div id="map"></div><script>
+ixmaps.Map("map", { mapType: "VT_TONER_LITE" })
+  .layer(ixmaps.layer("t").binding({ position: "lat|lon", position2: "lat2|lon2", size: "n" }).type("CHART|VECTOR|TREE|DASH|SIZE").style({ treebias: 0.5, treebiasfar: 0.3, twinbow: 0.05, lanes: false, sizepow: 2, normalsizevalue: 1000, maxcharts: 500, dash: true, dashlength: 30, dashgap: 2, dashunits: "px", dashspeed: 2, linecap: "round", dynamicscalepow: 2 }))
+  .layer(ixmaps.layer("k").binding({ position: "lat|lon", size: "n" }).type("KDE|SHOW").style({ bandwidth: 2, kdeheight: 0.1 }))
+  .layer(ixmaps.layer("s").binding({ position: "lat|lon", size: "n" }).type("CHART|SQUARE|SIZE").style({ normalsizevalue: 100 }));
+</script></body></html>

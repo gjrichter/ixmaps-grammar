@@ -137,3 +137,12 @@ test('the gl Map option themetools: valid for gl, gl-only for flat', () => {
   assert.deepEqual(errors(flat), [], 'flat: not an error (unknown option), only a gl-only warning');
   assert.deepEqual(flat.findings.filter(f => f.code === 'gl-only').map(f => f.keyword), ['themetools', 'themetools']);
 });
+
+test('the gl flow tree TREE, the flow dash keys, kdeheight and dynamicscalepow: valid for gl, gl-only for flat', () => {
+  const words = ['KDE', 'bandwidth', 'TREE', 'treebias', 'treebiasfar', 'twinbow', 'lanes', 'dash', 'dashlength', 'dashgap', 'dashunits', 'dashspeed', 'linecap', 'dynamicscalepow', 'kdeheight'];
+  const gl = checkFile(fx('gl_flows.html'), { engine: 'gl' });
+  assert.deepEqual(gl.findings.filter(f => f.severity === 'error' || f.severity === 'warning'), [], `engine gl: ${codes(gl).join(', ')}`);
+  const flat = checkFile(fx('gl_flows.html'));
+  assert.deepEqual(errors(flat), [], 'flat: not errors (typos), only gl-only warnings');
+  assert.deepEqual([...new Set(flat.findings.filter(f => f.code === 'gl-only').map(f => f.keyword))].sort(), words.slice().sort());
+});

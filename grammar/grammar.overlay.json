@@ -31,7 +31,19 @@
       "bubblewidth": "ixmaps-gl INFOBUBBLE: the card's max-width in px",
       "bubbleoffset": "ixmaps-gl INFOBUBBLE: the card's offset \"dx,dy\" in px",
       "bubbleclose": "ixmaps-gl INFOBUBBLE: 1 adds a close button to each card",
-      "bubblecss": "ixmaps-gl INFOBUBBLE: CSS appended to the cards' stylesheet"
+      "bubblecss": "ixmaps-gl INFOBUBBLE: CSS appended to the cards' stylesheet",
+      "kdeheight": "ixmaps-gl KDE terraces: the height of the top band in bandwidths, lower bands in equal steps (metres tied to the bandwidth); unset 0.1 (thin solids), above 0 opaque terraces, 0 the flat polygons",
+      "treebias": "ixmaps-gl CHART|VECTOR|TREE: alpha of the attach rule dist + alpha * treeDist (default 0.5; 0 merges most, about 1 a shortest-path star)",
+      "treebiasfar": "ixmaps-gl CHART|VECTOR|TREE: factor of treebias at the farthest origin of a hub (default 0.3; 1 = the same alpha for all), so far origins merge more",
+      "twinbow": "ixmaps-gl CHART|VECTOR|TREE: bow of the two opposite flows of a pair, a part of their length (e.g. 0.05); wins over lanes",
+      "lanes": "ixmaps-gl CHART|VECTOR|TREE: true shifts the two opposite flows of a pair into two lanes",
+      "linecap": "ixmaps-gl flow dashes (VECTOR/BEZIER, TREE): \"round\" ends the dashes in half circles (flat's SVG default is butt)",
+      "dash": "ixmaps-gl VECTOR/BEZIER/TREE: true/false switches the flow dashes on or off, overriding the DASH flag; changeable at runtime",
+      "dashlength": "ixmaps-gl flow dashes: the dash length in stroke widths (dashunits \"width\", at least 8 px) or in px at the object scale; unset flat's 50",
+      "dashgap": "ixmaps-gl flow dashes: the gap between the dashes, same units as dashlength; unset a short gap",
+      "dashunits": "ixmaps-gl flow dashes: \"width\" (stroke widths, default when dashlength or dashgap is set) or \"px\"",
+      "dashspeed": "ixmaps-gl flow dashes: seconds of one dash cycle (default 2)",
+      "dynamicscalepow": "ixmaps-gl: the dynamic object scaling exponent of this theme only (flat has it as the map option dynamicScalePow)"
     },
     "flags": {
       "SPLINE": "ixmaps-gl PLOT curve smoothing",
@@ -39,7 +51,8 @@
       "MLHEATMAP": "ixmaps-gl: MapLibre's native heatmap layer (GPU kernel, absolute density, radius and intensity follow the zoom); also on the globe",
       "KDE": "ixmaps-gl: kernel density estimate of the visible records as stacked polygon bands (worker + d3-contour); not drawn on the globe",
       "INFOBUBBLE": "ixmaps-gl: a permanent info card per item (DOM overlay, the meta.infobubble / tooltip template); at most style.bubblemax cards (default 50, \"all\" for none); on a chart type that cannot carry cards it warns once",
-      "NOICON": "ixmaps-gl: with INFOBUBBLE, cards only: no marker is drawn under them"
+      "NOICON": "ixmaps-gl: with INFOBUBBLE, cards only: no marker is drawn under them",
+      "TREE": "ixmaps-gl CHART|VECTOR|TREE: the flows of many origins merged into a flow tree whose segments carry the cumulative size; styles treebias, treebiasfar, twinbow, lanes, maxcharts"
     },
     "mapOptions": {
       "themetools": "ixmaps-gl: the right-click tool bar (tune / edit / config), on by default as flat's context menu; its code, ixmaps-gl-tools.js, loads on the first right-click — false turns it off, a string is the add-on's URL (not flat's tools option, the pan/info toggle button)"
