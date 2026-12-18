@@ -216,7 +216,7 @@
     },
     "COLUMN": {
       "gl": {
-        "note": "ixmaps-gl reads it for flat's bar width rule, but draws COLUMN bars as plain bars (BAR_INERT_FLAGS: noted in the console)"
+        "note": "CHART|BAR|COLUMN|3D (ixmaps-gl only): each bar is drawn as a 3D column, a deck.gl ColumnLayer (cylinder, or square with SQUARE); COLUMN without 3D is drawn as a plain bar with flat's wider bar (BAR_INERT_FLAGS: noted in the console). flat draws it as a plain bar"
       }
     },
     "CLIP": {
