@@ -24,10 +24,13 @@ sync: one vocabulary, per-engine support status, coverage as a number.
 ## Checking pages
 
 ```bash
-npx ixmaps-check page.html                 # lint against the ixmaps-flat grammar
-npx ixmaps-check --engine gl page.html     # + what ixmaps-gl lacks for this page
-npx ixmaps-check --quiet --json dir/       # all .html/.js/.json in dir, JSON output
+npx ixmaps-grammar page.html                 # lint against the ixmaps-flat grammar
+npx ixmaps-grammar --engine gl page.html     # + what ixmaps-gl lacks for this page
+npx ixmaps-grammar --quiet --json dir/       # all .html/.js/.json in dir, JSON output
 ```
+
+`npx` downloads the package on first use (Node 20 or newer). Once installed
+(`npm install -g ixmaps-grammar`), the command is called `ixmaps-check`.
 
 Exit code 1 on errors (`--strict`: also on warnings).
 

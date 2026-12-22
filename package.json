@@ -1,12 +1,19 @@
 {
   "name": "ixmaps-grammar",
-  "version": "0.1.36",
+  "version": "0.1.37",
   "description": "Machine-readable ixmaps theme grammar + API registry, and a static checker for ixmaps / ixmaps-gl pages",
   "type": "module",
   "bin": {
     "ixmaps-check": "bin/ixmaps-check.mjs"
   },
   "main": "src/check.mjs",
+  "files": [
+    "bin",
+    "src",
+    "dist",
+    "grammar/grammar.json",
+    "grammar/schema"
+  ],
   "scripts": {
     "extract": "node scripts/extract-grammar.mjs",
     "build": "node scripts/build-runtime.mjs",
@@ -15,6 +22,23 @@
   "engines": {
     "node": ">=20"
   },
+  "keywords": [
+    "ixmaps",
+    "ixmaps-gl",
+    "map",
+    "linter",
+    "validator",
+    "grammar"
+  ],
+  "homepage": "https://github.com/gjrichter/ixmaps-grammar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gjrichter/ixmaps-grammar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gjrichter/ixmaps-grammar/issues"
+  },
+  "author": "Guenter Richter",
   "license": "BSD-3-Clause",
   "dependencies": {
     "acorn": "^8.18.0",
