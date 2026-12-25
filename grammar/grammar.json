@@ -8,7 +8,7 @@
     },
     "gl": {
       "path": "~/Repositories/GitHub/ixmaps-gl/ixmaps-gl.js",
-      "commit": "f8b8ec3 2026-12-22"
+      "commit": "4354c26 2026-12-25"
     },
     "schema": {
       "path": "~/Sites/ixmaps/dev/flat_multi/ixmaps/schema/ixmaps/v1.2.json"
@@ -72,7 +72,7 @@
         "evidence": [
           "ixmaps-gl.js:2162",
           "ixmaps-gl.js:4731",
-          "ixmaps-gl.js:11054"
+          "ixmaps-gl.js:11065"
         ]
       }
     },
@@ -127,9 +127,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11247",
-          "ixmaps-gl.js:11260",
-          "ixmaps-gl.js:11425"
+          "ixmaps-gl.js:11258",
+          "ixmaps-gl.js:11271",
+          "ixmaps-gl.js:11436"
         ]
       }
     },
@@ -144,9 +144,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12882",
-          "ixmaps-gl.js:13827",
-          "ixmaps-gl.js:23732"
+          "ixmaps-gl.js:12893",
+          "ixmaps-gl.js:13838",
+          "ixmaps-gl.js:23764"
         ]
       }
     },
@@ -160,8 +160,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21360",
-          "ixmaps-gl.js:22102"
+          "ixmaps-gl.js:21392",
+          "ixmaps-gl.js:22134"
         ]
       }
     },
@@ -176,9 +176,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12671",
-          "ixmaps-gl.js:13536",
-          "ixmaps-gl.js:14891"
+          "ixmaps-gl.js:12682",
+          "ixmaps-gl.js:13547",
+          "ixmaps-gl.js:14902"
         ]
       }
     },
@@ -193,9 +193,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12763",
-          "ixmaps-gl.js:13204",
-          "ixmaps-gl.js:22887"
+          "ixmaps-gl.js:12774",
+          "ixmaps-gl.js:13215",
+          "ixmaps-gl.js:22919"
         ]
       }
     },
@@ -210,9 +210,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18524",
-          "ixmaps-gl.js:18926",
-          "ixmaps-gl.js:19083"
+          "ixmaps-gl.js:18556",
+          "ixmaps-gl.js:18958",
+          "ixmaps-gl.js:19115"
         ]
       }
     },
@@ -227,8 +227,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12941",
-          "ixmaps-gl.js:12975"
+          "ixmaps-gl.js:12952",
+          "ixmaps-gl.js:12986"
         ]
       }
     },
@@ -254,7 +254,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12629"
+          "ixmaps-gl.js:12640"
         ]
       }
     },
@@ -289,8 +289,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11568",
-          "ixmaps-gl.js:23649"
+          "ixmaps-gl.js:11579",
+          "ixmaps-gl.js:23681"
         ]
       }
     },
@@ -303,8 +303,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13253",
-          "ixmaps-gl.js:13271"
+          "ixmaps-gl.js:13264",
+          "ixmaps-gl.js:13282"
         ]
       }
     },
@@ -317,7 +317,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15054"
+          "ixmaps-gl.js:15065"
         ]
       }
     },
@@ -355,7 +355,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20195"
+          "ixmaps-gl.js:20227"
         ],
         "note": "ixmaps-gl puts the BOX title below the box (first baseline one font under it), as flat"
       }
@@ -381,9 +381,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18983",
-          "ixmaps-gl.js:19767",
-          "ixmaps-gl.js:20189"
+          "ixmaps-gl.js:19015",
+          "ixmaps-gl.js:19799",
+          "ixmaps-gl.js:20221"
         ],
         "note": "ixmaps-gl draws flat's chart box (maptheme.js 18446-18481, 18756-18925), matched against flat's SVG: a rectangle around the chart and its title (boxcolor, boxopacity, bordercolor, borderstyle, borderwidth, borderradius, boxmargin), or with CIRCULAR (CIRCULARBOX) a circle; shown between boxlower and boxupper. Tested as a substring, as flat. Not the AUTOSIZE/GRIDSIZE square box"
       }
@@ -401,7 +401,7 @@
         "evidence": [
           "ixmaps-gl.js:4693",
           "ixmaps-gl.js:7038",
-          "ixmaps-gl.js:11068"
+          "ixmaps-gl.js:11079"
         ]
       }
     },
@@ -416,7 +416,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12629"
+          "ixmaps-gl.js:12640"
         ]
       }
     },
@@ -428,7 +428,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18899"
+          "ixmaps-gl.js:18931"
         ]
       }
     },
@@ -440,8 +440,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18899",
-          "ixmaps-gl.js:18901"
+          "ixmaps-gl.js:18931",
+          "ixmaps-gl.js:18933"
         ]
       }
     },
@@ -456,7 +456,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14916"
+          "ixmaps-gl.js:14927"
         ]
       }
     },
@@ -482,9 +482,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13520",
-          "ixmaps-gl.js:14916",
-          "ixmaps-gl.js:15184"
+          "ixmaps-gl.js:13531",
+          "ixmaps-gl.js:14927",
+          "ixmaps-gl.js:15195"
         ]
       }
     },
@@ -528,9 +528,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12820",
-          "ixmaps-gl.js:12948",
-          "ixmaps-gl.js:13032"
+          "ixmaps-gl.js:12831",
+          "ixmaps-gl.js:12959",
+          "ixmaps-gl.js:13043"
         ],
         "note": "read by ixmaps-gl for pie, vector and bar charts; on a categorical GRIDSIZE|DOMINANT HexBin (flat's configurator writes CENTER|DOMINANT: the dominant category's symbol centered in the cell) gl draws exactly that — one cell per dominant category, centered — without testing the flag"
       }
@@ -545,8 +545,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:22906",
-          "ixmaps-gl.js:22912"
+          "ixmaps-gl.js:22938",
+          "ixmaps-gl.js:22944"
         ]
       }
     },
@@ -559,7 +559,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21871"
+          "ixmaps-gl.js:21903"
         ]
       }
     },
@@ -617,9 +617,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20193",
-          "ixmaps-gl.js:20247",
-          "ixmaps-gl.js:20387"
+          "ixmaps-gl.js:20225",
+          "ixmaps-gl.js:20279",
+          "ixmaps-gl.js:20419"
         ]
       }
     },
@@ -633,7 +633,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:22453"
+          "ixmaps-gl.js:22485"
         ]
       }
     },
@@ -648,7 +648,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12847"
+          "ixmaps-gl.js:12858"
         ],
         "note": "ixmaps-gl reads it for flat's SEQUENCE|CLIP colour classes; on CHART|WAFFLE it is noted, not drawn (WAFFLE_INERT_FLAGS)"
       }
@@ -710,8 +710,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12636",
-          "ixmaps-gl.js:12786"
+          "ixmaps-gl.js:12647",
+          "ixmaps-gl.js:12797"
         ],
         "note": "CHART|BAR|COLUMN|3D (ixmaps-gl only): each bar is drawn as a 3D column, a deck.gl ColumnLayer (cylinder, or square with SQUARE); COLUMN without 3D is drawn as a plain bar with flat's wider bar (BAR_INERT_FLAGS: noted in the console). flat draws it as a plain bar"
       }
@@ -753,8 +753,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6211",
-          "ixmaps-gl.js:15947",
-          "ixmaps-gl.js:17477"
+          "ixmaps-gl.js:15958",
+          "ixmaps-gl.js:17509"
         ]
       }
     },
@@ -768,7 +768,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12806"
+          "ixmaps-gl.js:12817"
         ]
       }
     },
@@ -782,7 +782,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12804"
+          "ixmaps-gl.js:12815"
         ]
       }
     },
@@ -795,7 +795,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12805"
+          "ixmaps-gl.js:12816"
         ]
       }
     },
@@ -821,8 +821,8 @@
         "status": "implicit",
         "evidence": [
           "ixmaps-gl.js:6453",
-          "ixmaps-gl.js:15736",
-          "ixmaps-gl.js:22190"
+          "ixmaps-gl.js:15747",
+          "ixmaps-gl.js:22222"
         ],
         "note": "ixmaps-gl aggregates as a per-record COUNT whenever binding.size is unset (ixmaps-gl.js:3802) and never tests the COUNT flag itself"
       }
@@ -846,7 +846,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12973"
+          "ixmaps-gl.js:12984"
         ]
       }
     },
@@ -861,8 +861,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:23733",
-          "ixmaps-gl.js:24004"
+          "ixmaps-gl.js:23765",
+          "ixmaps-gl.js:24036"
         ]
       }
     },
@@ -877,7 +877,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12574"
+          "ixmaps-gl.js:12585"
         ]
       }
     },
@@ -892,7 +892,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:16474"
+          "ixmaps-gl.js:16506"
         ]
       }
     },
@@ -907,9 +907,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12797",
-          "ixmaps-gl.js:12838",
-          "ixmaps-gl.js:12877"
+          "ixmaps-gl.js:12808",
+          "ixmaps-gl.js:12849",
+          "ixmaps-gl.js:12888"
         ]
       }
     },
@@ -945,8 +945,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:2102",
-          "ixmaps-gl.js:11831",
-          "ixmaps-gl.js:13517"
+          "ixmaps-gl.js:11842",
+          "ixmaps-gl.js:13528"
         ],
         "note": "ixmaps-gl ports flat's per-item form (loadValuesOfTheme: one value field with field100 → v − field100; several value fields → neighbour differences, last dropped) and after aggregation (maptheme.js 11000-11101): field100 on the cell sums for value-based AGGREGATE themes, and the series difference over a cell's values (grid PLOT)"
       }
@@ -992,7 +992,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12985"
+          "ixmaps-gl.js:12996"
         ]
       }
     },
@@ -1008,8 +1008,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6211",
-          "ixmaps-gl.js:15935",
-          "ixmaps-gl.js:17477"
+          "ixmaps-gl.js:15946",
+          "ixmaps-gl.js:17509"
         ]
       }
     },
@@ -1024,7 +1024,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13211"
+          "ixmaps-gl.js:13222"
         ]
       }
     },
@@ -1040,8 +1040,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6664",
-          "ixmaps-gl.js:18162",
-          "ixmaps-gl.js:19604"
+          "ixmaps-gl.js:18194",
+          "ixmaps-gl.js:19636"
         ]
       }
     },
@@ -1093,8 +1093,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:2188",
-          "ixmaps-gl.js:15062",
-          "ixmaps-gl.js:18162"
+          "ixmaps-gl.js:15073",
+          "ixmaps-gl.js:18194"
         ]
       }
     },
@@ -1119,9 +1119,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15060",
-          "ixmaps-gl.js:18162",
-          "ixmaps-gl.js:19604"
+          "ixmaps-gl.js:15071",
+          "ixmaps-gl.js:18194",
+          "ixmaps-gl.js:19636"
         ]
       }
     },
@@ -1136,9 +1136,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15054",
-          "ixmaps-gl.js:18162",
-          "ixmaps-gl.js:19605"
+          "ixmaps-gl.js:15065",
+          "ixmaps-gl.js:18194",
+          "ixmaps-gl.js:19637"
         ]
       }
     },
@@ -1179,7 +1179,7 @@
         "evidence": [
           "ixmaps-gl.js:7038",
           "ixmaps-gl.js:7648",
-          "ixmaps-gl.js:11568"
+          "ixmaps-gl.js:11579"
         ]
       }
     },
@@ -1201,7 +1201,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13987"
+          "ixmaps-gl.js:13998"
         ]
       }
     },
@@ -1216,9 +1216,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12863",
-          "ixmaps-gl.js:12986",
-          "ixmaps-gl.js:20202"
+          "ixmaps-gl.js:12874",
+          "ixmaps-gl.js:12997",
+          "ixmaps-gl.js:20234"
         ]
       }
     },
@@ -1263,8 +1263,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12799",
-          "ixmaps-gl.js:12809"
+          "ixmaps-gl.js:12810",
+          "ixmaps-gl.js:12820"
         ]
       }
     },
@@ -1279,7 +1279,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12807"
+          "ixmaps-gl.js:12818"
         ]
       }
     },
@@ -1292,7 +1292,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12808"
+          "ixmaps-gl.js:12819"
         ]
       }
     },
@@ -1314,8 +1314,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:19329",
-          "ixmaps-gl.js:19333"
+          "ixmaps-gl.js:19361",
+          "ixmaps-gl.js:19365"
         ]
       }
     },
@@ -1340,9 +1340,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12927",
-          "ixmaps-gl.js:23730",
-          "ixmaps-gl.js:23731"
+          "ixmaps-gl.js:12938",
+          "ixmaps-gl.js:23762",
+          "ixmaps-gl.js:23763"
         ]
       }
     },
@@ -1355,7 +1355,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12930"
+          "ixmaps-gl.js:12941"
         ]
       }
     },
@@ -1368,7 +1368,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12926"
+          "ixmaps-gl.js:12937"
         ]
       }
     },
@@ -1436,7 +1436,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13468"
+          "ixmaps-gl.js:13479"
         ]
       }
     },
@@ -1462,9 +1462,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11035",
-          "ixmaps-gl.js:11069",
-          "ixmaps-gl.js:11242"
+          "ixmaps-gl.js:11046",
+          "ixmaps-gl.js:11080",
+          "ixmaps-gl.js:11253"
         ]
       }
     },
@@ -1489,7 +1489,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13200"
+          "ixmaps-gl.js:13211"
         ]
       }
     },
@@ -1504,9 +1504,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13518",
-          "ixmaps-gl.js:14920",
-          "ixmaps-gl.js:15182"
+          "ixmaps-gl.js:13529",
+          "ixmaps-gl.js:14931",
+          "ixmaps-gl.js:15193"
         ]
       }
     },
@@ -1521,9 +1521,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13832",
-          "ixmaps-gl.js:18507",
-          "ixmaps-gl.js:18528"
+          "ixmaps-gl.js:13843",
+          "ixmaps-gl.js:18539",
+          "ixmaps-gl.js:18560"
         ]
       }
     },
@@ -1538,9 +1538,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18460",
-          "ixmaps-gl.js:21347",
-          "ixmaps-gl.js:22090"
+          "ixmaps-gl.js:18492",
+          "ixmaps-gl.js:21379",
+          "ixmaps-gl.js:22122"
         ]
       }
     },
@@ -1555,7 +1555,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:23731"
+          "ixmaps-gl.js:23763"
         ]
       }
     },
@@ -1569,7 +1569,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18983"
+          "ixmaps-gl.js:19015"
         ]
       }
     },
@@ -1586,7 +1586,7 @@
         "evidence": [
           "ixmaps-gl.js:7651",
           "ixmaps-gl.js:7652",
-          "ixmaps-gl.js:9010"
+          "ixmaps-gl.js:9021"
         ]
       }
     },
@@ -1601,9 +1601,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11054",
-          "ixmaps-gl.js:11070",
-          "ixmaps-gl.js:21442"
+          "ixmaps-gl.js:11065",
+          "ixmaps-gl.js:11081",
+          "ixmaps-gl.js:21474"
         ]
       }
     },
@@ -1616,8 +1616,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13280",
-          "ixmaps-gl.js:13285"
+          "ixmaps-gl.js:13291",
+          "ixmaps-gl.js:13296"
         ]
       }
     },
@@ -1630,8 +1630,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13282",
-          "ixmaps-gl.js:13287"
+          "ixmaps-gl.js:13293",
+          "ixmaps-gl.js:13298"
         ]
       }
     },
@@ -1644,8 +1644,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13284",
-          "ixmaps-gl.js:13289"
+          "ixmaps-gl.js:13295",
+          "ixmaps-gl.js:13300"
         ]
       }
     },
@@ -1658,8 +1658,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13281",
-          "ixmaps-gl.js:13286"
+          "ixmaps-gl.js:13292",
+          "ixmaps-gl.js:13297"
         ]
       }
     },
@@ -1672,8 +1672,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13283",
-          "ixmaps-gl.js:13288"
+          "ixmaps-gl.js:13294",
+          "ixmaps-gl.js:13299"
         ]
       }
     },
@@ -1686,7 +1686,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18872"
+          "ixmaps-gl.js:18904"
         ]
       }
     },
@@ -1699,7 +1699,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14737"
+          "ixmaps-gl.js:14748"
         ]
       }
     },
@@ -1746,7 +1746,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12748"
+          "ixmaps-gl.js:12759"
         ]
       }
     },
@@ -1761,9 +1761,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12851",
-          "ixmaps-gl.js:12944",
-          "ixmaps-gl.js:12949"
+          "ixmaps-gl.js:12862",
+          "ixmaps-gl.js:12955",
+          "ixmaps-gl.js:12960"
         ]
       }
     },
@@ -1776,7 +1776,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18763"
+          "ixmaps-gl.js:18795"
         ]
       }
     },
@@ -1789,8 +1789,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:7451",
-          "ixmaps-gl.js:8538",
-          "ixmaps-gl.js:8825"
+          "ixmaps-gl.js:8549",
+          "ixmaps-gl.js:8836"
         ]
       }
     },
@@ -1803,7 +1803,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12975"
+          "ixmaps-gl.js:12986"
         ]
       }
     },
@@ -1853,8 +1853,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6673",
-          "ixmaps-gl.js:13527",
-          "ixmaps-gl.js:14925"
+          "ixmaps-gl.js:13538",
+          "ixmaps-gl.js:14936"
         ]
       }
     },
@@ -1881,9 +1881,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11571",
-          "ixmaps-gl.js:11708",
-          "ixmaps-gl.js:15749"
+          "ixmaps-gl.js:11582",
+          "ixmaps-gl.js:11719",
+          "ixmaps-gl.js:15760"
         ]
       }
     },
@@ -1897,7 +1897,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13469"
+          "ixmaps-gl.js:13480"
         ]
       }
     },
@@ -1909,7 +1909,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11276"
+          "ixmaps-gl.js:11287"
         ]
       }
     },
@@ -1923,7 +1923,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11252"
+          "ixmaps-gl.js:11263"
         ]
       }
     },
@@ -1957,9 +1957,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12851",
-          "ixmaps-gl.js:12897",
-          "ixmaps-gl.js:12919"
+          "ixmaps-gl.js:12862",
+          "ixmaps-gl.js:12908",
+          "ixmaps-gl.js:12930"
         ]
       }
     },
@@ -1972,7 +1972,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13197"
+          "ixmaps-gl.js:13208"
         ]
       }
     },
@@ -1997,7 +1997,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11008"
+          "ixmaps-gl.js:11019"
         ]
       }
     },
@@ -2012,9 +2012,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11276",
-          "ixmaps-gl.js:11302",
-          "ixmaps-gl.js:19359"
+          "ixmaps-gl.js:11287",
+          "ixmaps-gl.js:11313",
+          "ixmaps-gl.js:19391"
         ]
       }
     },
@@ -2039,8 +2039,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8061",
-          "ixmaps-gl.js:8097"
+          "ixmaps-gl.js:8072",
+          "ixmaps-gl.js:8108"
         ]
       }
     },
@@ -2055,7 +2055,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14758"
+          "ixmaps-gl.js:14769"
         ]
       }
     },
@@ -2099,7 +2099,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13197"
+          "ixmaps-gl.js:13208"
         ]
       }
     },
@@ -2113,9 +2113,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13467",
-          "ixmaps-gl.js:15124",
-          "ixmaps-gl.js:15246"
+          "ixmaps-gl.js:13478",
+          "ixmaps-gl.js:15135",
+          "ixmaps-gl.js:15257"
         ]
       }
     },
@@ -2130,9 +2130,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13531",
-          "ixmaps-gl.js:15129",
-          "ixmaps-gl.js:15738"
+          "ixmaps-gl.js:13542",
+          "ixmaps-gl.js:15140",
+          "ixmaps-gl.js:15749"
         ]
       }
     },
@@ -2146,7 +2146,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18972"
+          "ixmaps-gl.js:19004"
         ]
       }
     },
@@ -2171,7 +2171,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12975"
+          "ixmaps-gl.js:12986"
         ]
       }
     },
@@ -2183,9 +2183,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13467",
-          "ixmaps-gl.js:15124",
-          "ixmaps-gl.js:15246"
+          "ixmaps-gl.js:13478",
+          "ixmaps-gl.js:15135",
+          "ixmaps-gl.js:15257"
         ]
       }
     },
@@ -2222,9 +2222,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12782",
-          "ixmaps-gl.js:13040",
-          "ixmaps-gl.js:17410"
+          "ixmaps-gl.js:12793",
+          "ixmaps-gl.js:13051",
+          "ixmaps-gl.js:17442"
         ]
       }
     },
@@ -2238,7 +2238,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21297"
+          "ixmaps-gl.js:21329"
         ]
       }
     },
@@ -2253,7 +2253,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21297"
+          "ixmaps-gl.js:21329"
         ]
       }
     },
@@ -2289,7 +2289,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21298"
+          "ixmaps-gl.js:21330"
         ]
       }
     },
@@ -2302,7 +2302,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21298"
+          "ixmaps-gl.js:21330"
         ]
       }
     },
@@ -2315,7 +2315,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14745"
+          "ixmaps-gl.js:14756"
         ]
       }
     },
@@ -2328,9 +2328,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13393",
-          "ixmaps-gl.js:14796",
-          "ixmaps-gl.js:23566"
+          "ixmaps-gl.js:13404",
+          "ixmaps-gl.js:14807",
+          "ixmaps-gl.js:23598"
         ]
       }
     },
@@ -2344,7 +2344,7 @@
       "gl": {
         "status": "implicit",
         "evidence": [
-          "ixmaps-gl.js:13394"
+          "ixmaps-gl.js:13405"
         ],
         "note": "flat's default (fNegativeValuePossible = true, maptheme.js 7742): the flag changes nothing there; ixmaps-gl likewise keeps negative values and sizes bubbles by the absolute value, as flat (valueRadius)"
       }
@@ -2414,8 +2414,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12986",
-          "ixmaps-gl.js:22923"
+          "ixmaps-gl.js:12997",
+          "ixmaps-gl.js:22955"
         ]
       }
     },
@@ -2445,9 +2445,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11739",
-          "ixmaps-gl.js:21490",
-          "ixmaps-gl.js:21883"
+          "ixmaps-gl.js:11750",
+          "ixmaps-gl.js:21522",
+          "ixmaps-gl.js:21915"
         ]
       }
     },
@@ -2462,9 +2462,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12869",
-          "ixmaps-gl.js:12891",
-          "ixmaps-gl.js:12941"
+          "ixmaps-gl.js:12880",
+          "ixmaps-gl.js:12902",
+          "ixmaps-gl.js:12952"
         ]
       }
     },
@@ -2479,8 +2479,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20979",
-          "ixmaps-gl.js:21153"
+          "ixmaps-gl.js:21011",
+          "ixmaps-gl.js:21185"
         ]
       }
     },
@@ -2503,8 +2503,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20988",
-          "ixmaps-gl.js:21153"
+          "ixmaps-gl.js:21020",
+          "ixmaps-gl.js:21185"
         ]
       }
     },
@@ -2519,9 +2519,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12749",
-          "ixmaps-gl.js:12810",
-          "ixmaps-gl.js:12899"
+          "ixmaps-gl.js:12760",
+          "ixmaps-gl.js:12821",
+          "ixmaps-gl.js:12910"
         ]
       }
     },
@@ -2557,9 +2557,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11053",
-          "ixmaps-gl.js:12757",
-          "ixmaps-gl.js:22539"
+          "ixmaps-gl.js:11064",
+          "ixmaps-gl.js:12768",
+          "ixmaps-gl.js:22571"
         ]
       }
     },
@@ -2588,9 +2588,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:22538",
-          "ixmaps-gl.js:23132",
-          "ixmaps-gl.js:23742"
+          "ixmaps-gl.js:22570",
+          "ixmaps-gl.js:23164",
+          "ixmaps-gl.js:23774"
         ]
       }
     },
@@ -2605,9 +2605,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12868",
-          "ixmaps-gl.js:12913",
-          "ixmaps-gl.js:18351"
+          "ixmaps-gl.js:12879",
+          "ixmaps-gl.js:12924",
+          "ixmaps-gl.js:18383"
         ]
       }
     },
@@ -2632,9 +2632,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12797",
-          "ixmaps-gl.js:12832",
-          "ixmaps-gl.js:12877"
+          "ixmaps-gl.js:12808",
+          "ixmaps-gl.js:12843",
+          "ixmaps-gl.js:12888"
         ]
       }
     },
@@ -2649,9 +2649,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12797",
-          "ixmaps-gl.js:12832",
-          "ixmaps-gl.js:12833"
+          "ixmaps-gl.js:12808",
+          "ixmaps-gl.js:12843",
+          "ixmaps-gl.js:12844"
         ]
       }
     },
@@ -2664,7 +2664,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12870"
+          "ixmaps-gl.js:12881"
         ]
       }
     },
@@ -2711,9 +2711,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11736",
-          "ixmaps-gl.js:11772",
-          "ixmaps-gl.js:24479"
+          "ixmaps-gl.js:11747",
+          "ixmaps-gl.js:11783",
+          "ixmaps-gl.js:24511"
         ]
       }
     },
@@ -2766,7 +2766,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15737"
+          "ixmaps-gl.js:15748"
         ]
       }
     },
@@ -2781,8 +2781,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14518",
-          "ixmaps-gl.js:18665"
+          "ixmaps-gl.js:14529",
+          "ixmaps-gl.js:18697"
         ]
       }
     },
@@ -2809,9 +2809,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13521",
-          "ixmaps-gl.js:14921",
-          "ixmaps-gl.js:15185"
+          "ixmaps-gl.js:13532",
+          "ixmaps-gl.js:14932",
+          "ixmaps-gl.js:15196"
         ]
       }
     },
@@ -2827,8 +2827,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:4722",
-          "ixmaps-gl.js:12629",
-          "ixmaps-gl.js:12645"
+          "ixmaps-gl.js:12640",
+          "ixmaps-gl.js:12656"
         ]
       }
     },
@@ -2861,8 +2861,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:4710",
-          "ixmaps-gl.js:11217",
-          "ixmaps-gl.js:11218"
+          "ixmaps-gl.js:11228",
+          "ixmaps-gl.js:11229"
         ]
       }
     },
@@ -2900,7 +2900,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12164"
+          "ixmaps-gl.js:12175"
         ]
       }
     },
@@ -2925,9 +2925,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12748",
-          "ixmaps-gl.js:13827",
-          "ixmaps-gl.js:23732"
+          "ixmaps-gl.js:12759",
+          "ixmaps-gl.js:13838",
+          "ixmaps-gl.js:23764"
         ]
       }
     },
@@ -2940,7 +2940,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:22600"
+          "ixmaps-gl.js:22632"
         ]
       }
     },
@@ -2956,7 +2956,7 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:2107",
-          "ixmaps-gl.js:17974"
+          "ixmaps-gl.js:18006"
         ]
       }
     },
@@ -3001,9 +3001,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13519",
-          "ixmaps-gl.js:14917",
-          "ixmaps-gl.js:15183"
+          "ixmaps-gl.js:13530",
+          "ixmaps-gl.js:14928",
+          "ixmaps-gl.js:15194"
         ]
       }
     },
@@ -3026,7 +3026,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14744"
+          "ixmaps-gl.js:14755"
         ]
       }
     },
@@ -3041,8 +3041,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21959",
-          "ixmaps-gl.js:23787"
+          "ixmaps-gl.js:21991",
+          "ixmaps-gl.js:23819"
         ]
       }
     },
@@ -3076,7 +3076,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13200"
+          "ixmaps-gl.js:13211"
         ]
       }
     },
@@ -3090,9 +3090,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12123",
-          "ixmaps-gl.js:12157",
-          "ixmaps-gl.js:18506"
+          "ixmaps-gl.js:12134",
+          "ixmaps-gl.js:12168",
+          "ixmaps-gl.js:18538"
         ]
       }
     },
@@ -3107,9 +3107,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11831",
-          "ixmaps-gl.js:13517",
-          "ixmaps-gl.js:13526"
+          "ixmaps-gl.js:11842",
+          "ixmaps-gl.js:13528",
+          "ixmaps-gl.js:13537"
         ]
       }
     },
@@ -3124,9 +3124,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15239",
-          "ixmaps-gl.js:15390",
-          "ixmaps-gl.js:18419"
+          "ixmaps-gl.js:15250",
+          "ixmaps-gl.js:15401",
+          "ixmaps-gl.js:18451"
         ]
       }
     },
@@ -3139,8 +3139,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13209",
-          "ixmaps-gl.js:23782"
+          "ixmaps-gl.js:13220",
+          "ixmaps-gl.js:23814"
         ]
       }
     },
@@ -3164,7 +3164,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21870"
+          "ixmaps-gl.js:21902"
         ]
       }
     },
@@ -3199,7 +3199,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12975"
+          "ixmaps-gl.js:12986"
         ]
       }
     },
@@ -3214,9 +3214,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11058",
-          "ixmaps-gl.js:12798",
-          "ixmaps-gl.js:12847"
+          "ixmaps-gl.js:11069",
+          "ixmaps-gl.js:12809",
+          "ixmaps-gl.js:12858"
         ]
       }
     },
@@ -3229,7 +3229,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13199"
+          "ixmaps-gl.js:13210"
         ]
       }
     },
@@ -3253,7 +3253,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13822"
+          "ixmaps-gl.js:13833"
         ]
       }
     },
@@ -3301,8 +3301,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11831",
-          "ixmaps-gl.js:12964"
+          "ixmaps-gl.js:11842",
+          "ixmaps-gl.js:12975"
         ]
       }
     },
@@ -3344,9 +3344,9 @@
       "gl": {
         "status": "implicit",
         "evidence": [
-          "ixmaps-gl.js:12749",
-          "ixmaps-gl.js:12986",
-          "ixmaps-gl.js:22426"
+          "ixmaps-gl.js:12760",
+          "ixmaps-gl.js:12997",
+          "ixmaps-gl.js:22458"
         ],
         "note": "ixmaps-gl always sizes CHART|BUBBLE by value (valueRadius) and never tests the SIZE flag (ixmaps-gl.js:3208) — behavior WITHOUT SIZE may differ from flat; unverified"
       }
@@ -3362,9 +3362,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11010",
-          "ixmaps-gl.js:12760",
-          "ixmaps-gl.js:12768"
+          "ixmaps-gl.js:11021",
+          "ixmaps-gl.js:12771",
+          "ixmaps-gl.js:12779"
         ]
       }
     },
@@ -3379,7 +3379,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11008"
+          "ixmaps-gl.js:11019"
         ]
       }
     },
@@ -3392,7 +3392,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11010"
+          "ixmaps-gl.js:11021"
         ]
       }
     },
@@ -3405,7 +3405,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11009"
+          "ixmaps-gl.js:11020"
         ]
       }
     },
@@ -3420,7 +3420,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11012"
+          "ixmaps-gl.js:11023"
         ]
       }
     },
@@ -3435,8 +3435,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11011",
-          "ixmaps-gl.js:12801"
+          "ixmaps-gl.js:11022",
+          "ixmaps-gl.js:12812"
         ]
       }
     },
@@ -3449,7 +3449,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13534"
+          "ixmaps-gl.js:13545"
         ]
       }
     },
@@ -3464,7 +3464,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11012"
+          "ixmaps-gl.js:11023"
         ]
       }
     },
@@ -3487,7 +3487,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11219"
+          "ixmaps-gl.js:11230"
         ]
       }
     },
@@ -3502,9 +3502,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12676",
-          "ixmaps-gl.js:12814",
-          "ixmaps-gl.js:13208"
+          "ixmaps-gl.js:12687",
+          "ixmaps-gl.js:12825",
+          "ixmaps-gl.js:13219"
         ]
       }
     },
@@ -3539,7 +3539,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13036"
+          "ixmaps-gl.js:13047"
         ]
       }
     },
@@ -3555,7 +3555,7 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:4697",
-          "ixmaps-gl.js:11708"
+          "ixmaps-gl.js:11719"
         ]
       }
     },
@@ -3568,7 +3568,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13199"
+          "ixmaps-gl.js:13210"
         ]
       }
     },
@@ -3583,9 +3583,9 @@
       "gl": {
         "status": "missing",
         "evidence": [
-          "ixmaps-gl.js:11241",
-          "ixmaps-gl.js:11247",
-          "ixmaps-gl.js:11393"
+          "ixmaps-gl.js:11252",
+          "ixmaps-gl.js:11258",
+          "ixmaps-gl.js:11404"
         ],
         "note": "stacked charts are not drawn by ixmaps-gl; it reads STACKED only to keep a per-item PLOT point marker for a 0 value, as flat does"
       }
@@ -3601,7 +3601,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21877"
+          "ixmaps-gl.js:21909"
         ]
       }
     },
@@ -3616,8 +3616,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13194",
-          "ixmaps-gl.js:22486"
+          "ixmaps-gl.js:13205",
+          "ixmaps-gl.js:22518"
         ]
       }
     },
@@ -3644,7 +3644,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14586"
+          "ixmaps-gl.js:14597"
         ]
       }
     },
@@ -3660,8 +3660,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6434",
-          "ixmaps-gl.js:15736",
-          "ixmaps-gl.js:22507"
+          "ixmaps-gl.js:15747",
+          "ixmaps-gl.js:22539"
         ]
       }
     },
@@ -3676,9 +3676,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11068",
-          "ixmaps-gl.js:11571",
-          "ixmaps-gl.js:12629"
+          "ixmaps-gl.js:11079",
+          "ixmaps-gl.js:11582",
+          "ixmaps-gl.js:12640"
         ]
       }
     },
@@ -3691,7 +3691,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13267"
+          "ixmaps-gl.js:13278"
         ]
       }
     },
@@ -3719,7 +3719,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:24347"
+          "ixmaps-gl.js:24379"
         ]
       }
     },
@@ -3734,9 +3734,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12786",
-          "ixmaps-gl.js:12788",
-          "ixmaps-gl.js:13243"
+          "ixmaps-gl.js:12797",
+          "ixmaps-gl.js:12799",
+          "ixmaps-gl.js:13254"
         ]
       }
     },
@@ -3751,9 +3751,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12786",
-          "ixmaps-gl.js:12787",
-          "ixmaps-gl.js:12986"
+          "ixmaps-gl.js:12797",
+          "ixmaps-gl.js:12798",
+          "ixmaps-gl.js:12997"
         ]
       }
     },
@@ -3767,8 +3767,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:19767",
-          "ixmaps-gl.js:20197"
+          "ixmaps-gl.js:19799",
+          "ixmaps-gl.js:20229"
         ],
         "note": "ixmaps-gl draws the item title (binding title / titlefield) with a BOX, as flat's BOX block: font 5·normalX(1)·textscale in textcolor over a white halo, wrapped to the box width, a cell of more than 3 items titled \"(n)\". Tested as a substring, so BOTTOMTITLESUM counts; CLIPPEDTITLE and titleupper/titlelower are not read"
       }
@@ -3814,8 +3814,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13396",
-          "ixmaps-gl.js:14654"
+          "ixmaps-gl.js:13407",
+          "ixmaps-gl.js:14665"
         ]
       }
     },
@@ -3830,8 +3830,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13395",
-          "ixmaps-gl.js:18763"
+          "ixmaps-gl.js:13406",
+          "ixmaps-gl.js:18795"
         ]
       }
     },
@@ -3845,9 +3845,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12819",
-          "ixmaps-gl.js:12944",
-          "ixmaps-gl.js:13037"
+          "ixmaps-gl.js:12830",
+          "ixmaps-gl.js:12955",
+          "ixmaps-gl.js:13048"
         ]
       }
     },
@@ -3862,8 +3862,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:4697",
-          "ixmaps-gl.js:11068",
-          "ixmaps-gl.js:11571"
+          "ixmaps-gl.js:11079",
+          "ixmaps-gl.js:11582"
         ]
       }
     },
@@ -3877,7 +3877,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12985"
+          "ixmaps-gl.js:12996"
         ]
       }
     },
@@ -3892,9 +3892,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12973",
-          "ixmaps-gl.js:12976",
-          "ixmaps-gl.js:22229"
+          "ixmaps-gl.js:12984",
+          "ixmaps-gl.js:12987",
+          "ixmaps-gl.js:22261"
         ]
       }
     },
@@ -3909,9 +3909,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12941",
-          "ixmaps-gl.js:12961",
-          "ixmaps-gl.js:18341"
+          "ixmaps-gl.js:12952",
+          "ixmaps-gl.js:12972",
+          "ixmaps-gl.js:18373"
         ]
       }
     },
@@ -3926,8 +3926,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11568",
-          "ixmaps-gl.js:23563"
+          "ixmaps-gl.js:11579",
+          "ixmaps-gl.js:23595"
         ]
       }
     },
@@ -3954,9 +3954,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12965",
-          "ixmaps-gl.js:12985",
-          "ixmaps-gl.js:13011"
+          "ixmaps-gl.js:12976",
+          "ixmaps-gl.js:12996",
+          "ixmaps-gl.js:13022"
         ],
         "note": "ixmaps-gl reads it where flat does for bar VALUES text placement, but draws 3D volume bars as plain bars (BAR_INERT_FLAGS: noted in the console); on pies it is noted, drawn flat"
       }
@@ -3972,8 +3972,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12629",
-          "ixmaps-gl.js:12645"
+          "ixmaps-gl.js:12640",
+          "ixmaps-gl.js:12656"
         ]
       }
     },
@@ -3987,8 +3987,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12670",
-          "ixmaps-gl.js:12678"
+          "ixmaps-gl.js:12681",
+          "ixmaps-gl.js:12689"
         ]
       }
     },
@@ -4001,7 +4001,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:22470"
+          "ixmaps-gl.js:22502"
         ]
       }
     },
@@ -4027,8 +4027,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:7451",
-          "ixmaps-gl.js:8538",
-          "ixmaps-gl.js:8825"
+          "ixmaps-gl.js:8549",
+          "ixmaps-gl.js:8836"
         ]
       }
     },
@@ -4041,7 +4041,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12858"
+          "ixmaps-gl.js:12869"
         ]
       }
     },
@@ -4064,7 +4064,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13196"
+          "ixmaps-gl.js:13207"
         ]
       }
     },
@@ -4077,7 +4077,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13196"
+          "ixmaps-gl.js:13207"
         ]
       }
     },
@@ -4100,7 +4100,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13198"
+          "ixmaps-gl.js:13209"
         ]
       }
     },
@@ -4113,7 +4113,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13198"
+          "ixmaps-gl.js:13209"
         ]
       }
     },
@@ -4126,7 +4126,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:13243"
+          "ixmaps-gl.js:13254"
         ]
       }
     },
@@ -4152,9 +4152,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11237",
-          "ixmaps-gl.js:11404",
-          "ixmaps-gl.js:11475"
+          "ixmaps-gl.js:11248",
+          "ixmaps-gl.js:11415",
+          "ixmaps-gl.js:11486"
         ]
       }
     },
@@ -4169,9 +4169,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11237",
-          "ixmaps-gl.js:11404",
-          "ixmaps-gl.js:11475"
+          "ixmaps-gl.js:11248",
+          "ixmaps-gl.js:11415",
+          "ixmaps-gl.js:11486"
         ]
       }
     },
@@ -4186,9 +4186,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11217",
-          "ixmaps-gl.js:11218",
-          "ixmaps-gl.js:12790"
+          "ixmaps-gl.js:11228",
+          "ixmaps-gl.js:11229",
+          "ixmaps-gl.js:12801"
         ]
       }
     },
@@ -4243,9 +4243,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15928",
-          "ixmaps-gl.js:16754",
-          "ixmaps-gl.js:17207"
+          "ixmaps-gl.js:15939",
+          "ixmaps-gl.js:16786",
+          "ixmaps-gl.js:17239"
         ]
       }
     },
@@ -4266,8 +4266,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:16790",
-          "ixmaps-gl.js:16791"
+          "ixmaps-gl.js:16822",
+          "ixmaps-gl.js:16823"
         ]
       }
     },
@@ -4287,8 +4287,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:16796",
-          "ixmaps-gl.js:16799"
+          "ixmaps-gl.js:16828",
+          "ixmaps-gl.js:16831"
         ]
       }
     },
@@ -4308,8 +4308,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15928",
-          "ixmaps-gl.js:16754"
+          "ixmaps-gl.js:15939",
+          "ixmaps-gl.js:16786"
         ]
       }
     },
@@ -4329,8 +4329,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:16796",
-          "ixmaps-gl.js:16799"
+          "ixmaps-gl.js:16828",
+          "ixmaps-gl.js:16831"
         ]
       }
     },
@@ -4350,9 +4350,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11672",
-          "ixmaps-gl.js:19843",
-          "ixmaps-gl.js:20196"
+          "ixmaps-gl.js:11683",
+          "ixmaps-gl.js:19875",
+          "ixmaps-gl.js:20228"
         ]
       }
     },
@@ -4468,9 +4468,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20255",
-          "ixmaps-gl.js:20258",
-          "ixmaps-gl.js:20363"
+          "ixmaps-gl.js:20287",
+          "ixmaps-gl.js:20290",
+          "ixmaps-gl.js:20395"
         ]
       }
     },
@@ -4490,7 +4490,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20367"
+          "ixmaps-gl.js:20399"
         ]
       }
     },
@@ -4510,8 +4510,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20359",
-          "ixmaps-gl.js:23148"
+          "ixmaps-gl.js:20391",
+          "ixmaps-gl.js:23180"
         ]
       }
     },
@@ -4531,9 +4531,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20366",
-          "ixmaps-gl.js:23152",
-          "ixmaps-gl.js:23401"
+          "ixmaps-gl.js:20398",
+          "ixmaps-gl.js:23184",
+          "ixmaps-gl.js:23433"
         ]
       }
     },
@@ -4553,9 +4553,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20255",
-          "ixmaps-gl.js:20256",
-          "ixmaps-gl.js:20361"
+          "ixmaps-gl.js:20287",
+          "ixmaps-gl.js:20288",
+          "ixmaps-gl.js:20393"
         ]
       }
     },
@@ -4574,7 +4574,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11942"
+          "ixmaps-gl.js:11953"
         ]
       }
     },
@@ -4594,7 +4594,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20194"
+          "ixmaps-gl.js:20226"
         ]
       }
     },
@@ -4614,9 +4614,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20251",
-          "ixmaps-gl.js:20378",
-          "ixmaps-gl.js:23147"
+          "ixmaps-gl.js:20283",
+          "ixmaps-gl.js:20410",
+          "ixmaps-gl.js:23179"
         ]
       }
     },
@@ -4636,7 +4636,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11942"
+          "ixmaps-gl.js:11953"
         ]
       }
     },
@@ -4656,7 +4656,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14596"
+          "ixmaps-gl.js:14607"
         ]
       }
     },
@@ -4710,8 +4710,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:22498",
-          "ixmaps-gl.js:22520"
+          "ixmaps-gl.js:22530",
+          "ixmaps-gl.js:22552"
         ]
       }
     },
@@ -4731,7 +4731,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11888"
+          "ixmaps-gl.js:11899"
         ]
       }
     },
@@ -4751,7 +4751,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11887"
+          "ixmaps-gl.js:11898"
         ]
       }
     },
@@ -4786,9 +4786,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14415",
-          "ixmaps-gl.js:14990",
-          "ixmaps-gl.js:14996"
+          "ixmaps-gl.js:14426",
+          "ixmaps-gl.js:15001",
+          "ixmaps-gl.js:15007"
         ]
       }
     },
@@ -4919,7 +4919,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:19678"
+          "ixmaps-gl.js:19710"
         ]
       }
     },
@@ -4953,7 +4953,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:23510"
+          "ixmaps-gl.js:23542"
         ]
       }
     },
@@ -4972,8 +4972,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:5196",
-          "ixmaps-gl.js:14415",
-          "ixmaps-gl.js:14990"
+          "ixmaps-gl.js:14426",
+          "ixmaps-gl.js:15001"
         ]
       }
     },
@@ -5022,7 +5022,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:23513"
+          "ixmaps-gl.js:23545"
         ]
       }
     },
@@ -5287,7 +5287,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25048"
+          "ixmaps-gl.js:25080"
         ]
       }
     },
@@ -5430,9 +5430,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:17673",
-          "ixmaps-gl.js:18263",
-          "ixmaps-gl.js:19010"
+          "ixmaps-gl.js:17705",
+          "ixmaps-gl.js:18295",
+          "ixmaps-gl.js:19042"
         ]
       }
     },
@@ -5469,8 +5469,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:19675",
-          "ixmaps-gl.js:23109"
+          "ixmaps-gl.js:19707",
+          "ixmaps-gl.js:23141"
         ]
       }
     },
@@ -5490,7 +5490,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:23109"
+          "ixmaps-gl.js:23141"
         ]
       }
     },
@@ -5509,7 +5509,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11876"
+          "ixmaps-gl.js:11887"
         ]
       }
     },
@@ -5528,7 +5528,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11876"
+          "ixmaps-gl.js:11887"
         ]
       }
     },
@@ -5561,9 +5561,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15132",
-          "ixmaps-gl.js:15186",
-          "ixmaps-gl.js:22833"
+          "ixmaps-gl.js:15143",
+          "ixmaps-gl.js:15197",
+          "ixmaps-gl.js:22865"
         ]
       }
     },
@@ -5659,9 +5659,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14898",
-          "ixmaps-gl.js:15182",
-          "ixmaps-gl.js:16181"
+          "ixmaps-gl.js:14909",
+          "ixmaps-gl.js:15193",
+          "ixmaps-gl.js:16192"
         ]
       }
     },
@@ -5680,7 +5680,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:23707"
+          "ixmaps-gl.js:23739"
         ]
       }
     },
@@ -5700,7 +5700,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11897"
+          "ixmaps-gl.js:11908"
         ]
       }
     },
@@ -5720,7 +5720,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11897"
+          "ixmaps-gl.js:11908"
         ]
       }
     },
@@ -5791,9 +5791,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15925",
-          "ixmaps-gl.js:16750",
-          "ixmaps-gl.js:16769"
+          "ixmaps-gl.js:15936",
+          "ixmaps-gl.js:16782",
+          "ixmaps-gl.js:16801"
         ]
       }
     },
@@ -5813,9 +5813,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:16763",
-          "ixmaps-gl.js:16764",
-          "ixmaps-gl.js:18418"
+          "ixmaps-gl.js:16795",
+          "ixmaps-gl.js:16796",
+          "ixmaps-gl.js:18450"
         ]
       }
     },
@@ -5835,9 +5835,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11216",
-          "ixmaps-gl.js:17322",
-          "ixmaps-gl.js:18900"
+          "ixmaps-gl.js:11227",
+          "ixmaps-gl.js:17354",
+          "ixmaps-gl.js:18932"
         ]
       }
     },
@@ -5870,7 +5870,7 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:4866",
-          "ixmaps-gl.js:25510"
+          "ixmaps-gl.js:25542"
         ]
       }
     },
@@ -5962,8 +5962,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21411",
-          "ixmaps-gl.js:24209"
+          "ixmaps-gl.js:21443",
+          "ixmaps-gl.js:24241"
         ]
       }
     },
@@ -5981,7 +5981,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11990"
+          "ixmaps-gl.js:12001"
         ]
       }
     },
@@ -6001,7 +6001,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:24206"
+          "ixmaps-gl.js:24238"
         ]
       }
     },
@@ -6021,7 +6021,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11990"
+          "ixmaps-gl.js:12001"
         ]
       }
     },
@@ -6040,7 +6040,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11888"
+          "ixmaps-gl.js:11899"
         ]
       }
     },
@@ -6059,7 +6059,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11887"
+          "ixmaps-gl.js:11898"
         ]
       }
     },
@@ -6137,7 +6137,7 @@
         "evidence": [
           "ixmaps-gl.js:2723",
           "ixmaps-gl.js:6248",
-          "ixmaps-gl.js:11247"
+          "ixmaps-gl.js:11258"
         ]
       }
     },
@@ -6345,9 +6345,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11255",
-          "ixmaps-gl.js:11281",
-          "ixmaps-gl.js:23706"
+          "ixmaps-gl.js:11266",
+          "ixmaps-gl.js:11292",
+          "ixmaps-gl.js:23738"
         ]
       }
     },
@@ -6366,9 +6366,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11614",
-          "ixmaps-gl.js:24019",
-          "ixmaps-gl.js:23761"
+          "ixmaps-gl.js:11625",
+          "ixmaps-gl.js:24051",
+          "ixmaps-gl.js:23793"
         ]
       }
     },
@@ -6386,7 +6386,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11927"
+          "ixmaps-gl.js:11938"
         ]
       }
     },
@@ -6407,8 +6407,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6643",
-          "ixmaps-gl.js:18909",
-          "ixmaps-gl.js:19039"
+          "ixmaps-gl.js:18941",
+          "ixmaps-gl.js:19071"
         ]
       }
     },
@@ -6492,8 +6492,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6643",
-          "ixmaps-gl.js:18909",
-          "ixmaps-gl.js:21255"
+          "ixmaps-gl.js:18941",
+          "ixmaps-gl.js:21287"
         ]
       }
     },
@@ -6513,7 +6513,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:19678"
+          "ixmaps-gl.js:19710"
         ]
       }
     },
@@ -6532,7 +6532,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:19679"
+          "ixmaps-gl.js:19711"
         ]
       }
     },
@@ -6552,9 +6552,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:7795",
-          "ixmaps-gl.js:8500",
-          "ixmaps-gl.js:8510"
+          "ixmaps-gl.js:7806",
+          "ixmaps-gl.js:8511",
+          "ixmaps-gl.js:8521"
         ]
       }
     },
@@ -6574,9 +6574,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18038",
-          "ixmaps-gl.js:18149",
-          "ixmaps-gl.js:22462"
+          "ixmaps-gl.js:18070",
+          "ixmaps-gl.js:18181",
+          "ixmaps-gl.js:22494"
         ]
       }
     },
@@ -6613,9 +6613,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11036",
-          "ixmaps-gl.js:11079",
-          "ixmaps-gl.js:11234"
+          "ixmaps-gl.js:11047",
+          "ixmaps-gl.js:11090",
+          "ixmaps-gl.js:11245"
         ]
       }
     },
@@ -6634,9 +6634,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11671",
-          "ixmaps-gl.js:19843",
-          "ixmaps-gl.js:22547"
+          "ixmaps-gl.js:11682",
+          "ixmaps-gl.js:19875",
+          "ixmaps-gl.js:22579"
         ]
       }
     },
@@ -6655,9 +6655,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11671",
-          "ixmaps-gl.js:19843",
-          "ixmaps-gl.js:22547"
+          "ixmaps-gl.js:11682",
+          "ixmaps-gl.js:19875",
+          "ixmaps-gl.js:22579"
         ]
       }
     },
@@ -6711,7 +6711,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20980"
+          "ixmaps-gl.js:21012"
         ]
       }
     },
@@ -6748,9 +6748,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14998",
-          "ixmaps-gl.js:18748",
-          "ixmaps-gl.js:21015"
+          "ixmaps-gl.js:15009",
+          "ixmaps-gl.js:18780",
+          "ixmaps-gl.js:21047"
         ]
       }
     },
@@ -6772,7 +6772,7 @@
         "evidence": [
           "ixmaps-gl.js:6638",
           "ixmaps-gl.js:6668",
-          "ixmaps-gl.js:14682"
+          "ixmaps-gl.js:14693"
         ]
       }
     },
@@ -6792,9 +6792,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11226",
-          "ixmaps-gl.js:11395",
-          "ixmaps-gl.js:11466"
+          "ixmaps-gl.js:11237",
+          "ixmaps-gl.js:11406",
+          "ixmaps-gl.js:11477"
         ]
       }
     },
@@ -6863,7 +6863,7 @@
         "evidence": [
           "ixmaps-gl.js:2800",
           "ixmaps-gl.js:7046",
-          "ixmaps-gl.js:11036"
+          "ixmaps-gl.js:11047"
         ]
       }
     },
@@ -6882,7 +6882,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:9297"
+          "ixmaps-gl.js:9308"
         ]
       }
     },
@@ -6902,7 +6902,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11925"
+          "ixmaps-gl.js:11936"
         ]
       }
     },
@@ -6918,9 +6918,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18103",
-          "ixmaps-gl.js:21312",
-          "ixmaps-gl.js:22387"
+          "ixmaps-gl.js:18135",
+          "ixmaps-gl.js:21344",
+          "ixmaps-gl.js:22419"
         ]
       }
     },
@@ -6936,9 +6936,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18105",
-          "ixmaps-gl.js:21314",
-          "ixmaps-gl.js:22389"
+          "ixmaps-gl.js:18137",
+          "ixmaps-gl.js:21346",
+          "ixmaps-gl.js:22421"
         ]
       }
     },
@@ -6954,9 +6954,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18105",
-          "ixmaps-gl.js:21314",
-          "ixmaps-gl.js:22389"
+          "ixmaps-gl.js:18137",
+          "ixmaps-gl.js:21346",
+          "ixmaps-gl.js:22421"
         ]
       }
     },
@@ -6976,7 +6976,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11928"
+          "ixmaps-gl.js:11939"
         ]
       }
     },
@@ -6996,7 +6996,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11928"
+          "ixmaps-gl.js:11939"
         ]
       }
     },
@@ -7035,7 +7035,7 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6553",
-          "ixmaps-gl.js:25070"
+          "ixmaps-gl.js:25102"
         ]
       }
     },
@@ -7056,9 +7056,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11071",
-          "ixmaps-gl.js:25205",
-          "ixmaps-gl.js:25276"
+          "ixmaps-gl.js:11082",
+          "ixmaps-gl.js:25237",
+          "ixmaps-gl.js:25308"
         ]
       }
     },
@@ -7078,9 +7078,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11013",
-          "ixmaps-gl.js:19672",
-          "ixmaps-gl.js:24038"
+          "ixmaps-gl.js:11024",
+          "ixmaps-gl.js:19704",
+          "ixmaps-gl.js:24070"
         ]
       }
     },
@@ -7117,7 +7117,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25047"
+          "ixmaps-gl.js:25079"
         ]
       }
     },
@@ -7154,7 +7154,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8663"
+          "ixmaps-gl.js:8674"
         ]
       }
     },
@@ -7175,8 +7175,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:4699",
-          "ixmaps-gl.js:16126",
-          "ixmaps-gl.js:16131"
+          "ixmaps-gl.js:16137",
+          "ixmaps-gl.js:16142"
         ]
       }
     },
@@ -7197,8 +7197,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:4699",
-          "ixmaps-gl.js:11225",
-          "ixmaps-gl.js:11394"
+          "ixmaps-gl.js:11236",
+          "ixmaps-gl.js:11405"
         ]
       }
     },
@@ -7218,8 +7218,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:16131",
-          "ixmaps-gl.js:16146"
+          "ixmaps-gl.js:16142",
+          "ixmaps-gl.js:16157"
         ]
       }
     },
@@ -7251,9 +7251,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12012",
-          "ixmaps-gl.js:18366",
-          "ixmaps-gl.js:24379"
+          "ixmaps-gl.js:12023",
+          "ixmaps-gl.js:18398",
+          "ixmaps-gl.js:24411"
         ]
       }
     },
@@ -7306,9 +7306,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:21725",
-          "ixmaps-gl.js:24203",
-          "ixmaps-gl.js:19677"
+          "ixmaps-gl.js:21757",
+          "ixmaps-gl.js:24235",
+          "ixmaps-gl.js:19709"
         ]
       }
     },
@@ -7329,7 +7329,7 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6958",
-          "ixmaps-gl.js:25278"
+          "ixmaps-gl.js:25310"
         ]
       }
     },
@@ -7372,9 +7372,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20032",
-          "ixmaps-gl.js:20100",
-          "ixmaps-gl.js:25277"
+          "ixmaps-gl.js:20064",
+          "ixmaps-gl.js:20132",
+          "ixmaps-gl.js:25309"
         ]
       }
     },
@@ -7409,8 +7409,8 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20222",
-          "ixmaps-gl.js:23146"
+          "ixmaps-gl.js:20254",
+          "ixmaps-gl.js:23178"
         ]
       }
     },
@@ -7430,7 +7430,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:20190"
+          "ixmaps-gl.js:20222"
         ]
       }
     },
@@ -7529,7 +7529,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:19821"
+          "ixmaps-gl.js:19853"
         ]
       }
     },
@@ -7548,9 +7548,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:12012",
-          "ixmaps-gl.js:18366",
-          "ixmaps-gl.js:24379"
+          "ixmaps-gl.js:12023",
+          "ixmaps-gl.js:18398",
+          "ixmaps-gl.js:24411"
         ]
       }
     },
@@ -7570,9 +7570,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11803",
-          "ixmaps-gl.js:11810",
-          "ixmaps-gl.js:17647"
+          "ixmaps-gl.js:11814",
+          "ixmaps-gl.js:11821",
+          "ixmaps-gl.js:17679"
         ]
       }
     },
@@ -7595,7 +7595,7 @@
         "evidence": [
           "ixmaps-gl.js:6434",
           "ixmaps-gl.js:6437",
-          "ixmaps-gl.js:11792"
+          "ixmaps-gl.js:11803"
         ]
       }
     },
@@ -7614,7 +7614,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11981"
+          "ixmaps-gl.js:11992"
         ]
       }
     },
@@ -7651,9 +7651,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14401",
-          "ixmaps-gl.js:14402",
-          "ixmaps-gl.js:15963"
+          "ixmaps-gl.js:14412",
+          "ixmaps-gl.js:14413",
+          "ixmaps-gl.js:15974"
         ]
       }
     },
@@ -7673,9 +7673,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:18361",
-          "ixmaps-gl.js:19020",
-          "ixmaps-gl.js:21608"
+          "ixmaps-gl.js:18393",
+          "ixmaps-gl.js:19052",
+          "ixmaps-gl.js:21640"
         ]
       }
     },
@@ -7691,7 +7691,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11981"
+          "ixmaps-gl.js:11992"
         ]
       }
     },
@@ -7707,7 +7707,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11980"
+          "ixmaps-gl.js:11991"
         ]
       }
     },
@@ -7727,7 +7727,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11980"
+          "ixmaps-gl.js:11991"
         ]
       }
     },
@@ -7746,7 +7746,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15791"
+          "ixmaps-gl.js:15802"
         ]
       }
     },
@@ -7779,7 +7779,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:14838"
+          "ixmaps-gl.js:14849"
         ]
       }
     },
@@ -7799,9 +7799,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:15964",
-          "ixmaps-gl.js:17334",
-          "ixmaps-gl.js:18811"
+          "ixmaps-gl.js:15975",
+          "ixmaps-gl.js:17366",
+          "ixmaps-gl.js:18843"
         ]
       }
     },
@@ -7872,7 +7872,7 @@
         "evidence": [
           "ixmaps-gl.js:6239",
           "ixmaps-gl.js:6664",
-          "ixmaps-gl.js:14360"
+          "ixmaps-gl.js:14371"
         ]
       }
     },
@@ -7886,7 +7886,7 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6239",
-          "ixmaps-gl.js:14361"
+          "ixmaps-gl.js:14372"
         ]
       }
     },
@@ -7925,7 +7925,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:23510"
+          "ixmaps-gl.js:23542"
         ]
       }
     },
@@ -7975,8 +7975,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:6242",
-          "ixmaps-gl.js:14449",
-          "ixmaps-gl.js:14801"
+          "ixmaps-gl.js:14460",
+          "ixmaps-gl.js:14812"
         ]
       }
     },
@@ -8082,7 +8082,7 @@
         "evidence": [
           "ixmaps-gl.js:2065",
           "ixmaps-gl.js:2875",
-          "ixmaps-gl.js:9680"
+          "ixmaps-gl.js:9691"
         ]
       }
     },
@@ -8150,7 +8150,7 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:2103",
-          "ixmaps-gl.js:23656"
+          "ixmaps-gl.js:23688"
         ]
       }
     },
@@ -8371,7 +8371,7 @@
         "evidence": [
           "ixmaps-gl.js:6940",
           "ixmaps-gl.js:6941",
-          "ixmaps-gl.js:8350"
+          "ixmaps-gl.js:8361"
         ]
       }
     },
@@ -8397,9 +8397,9 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:16828",
-          "ixmaps-gl.js:17201",
-          "ixmaps-gl.js:18845"
+          "ixmaps-gl.js:16860",
+          "ixmaps-gl.js:17233",
+          "ixmaps-gl.js:18877"
         ]
       }
     },
@@ -8553,8 +8553,8 @@
         "status": "impl",
         "evidence": [
           "ixmaps-gl.js:7417",
-          "ixmaps-gl.js:7795",
-          "ixmaps-gl.js:8500"
+          "ixmaps-gl.js:7806",
+          "ixmaps-gl.js:8511"
         ]
       }
     },
@@ -8571,7 +8571,7 @@
         "evidence": [
           "ixmaps-gl.js:1582",
           "ixmaps-gl.js:6811",
-          "ixmaps-gl.js:17250"
+          "ixmaps-gl.js:17282"
         ]
       }
     },
@@ -8603,7 +8603,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:17228"
+          "ixmaps-gl.js:17260"
         ]
       }
     }
@@ -9219,7 +9219,7 @@
         "evidence": [
           "ixmaps-gl.js:6140",
           "ixmaps-gl.js:6198",
-          "ixmaps-gl.js:7719"
+          "ixmaps-gl.js:7730"
         ]
       }
     },
@@ -9235,7 +9235,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:7685"
+          "ixmaps-gl.js:7696"
         ]
       }
     },
@@ -9284,7 +9284,7 @@
         "evidence": [
           "ixmaps-gl.js:6179",
           "ixmaps-gl.js:6305",
-          "ixmaps-gl.js:8961"
+          "ixmaps-gl.js:8972"
         ]
       }
     },
@@ -9342,7 +9342,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:7726"
+          "ixmaps-gl.js:7737"
         ]
       }
     },
@@ -9804,7 +9804,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:10933"
+          "ixmaps-gl.js:10944"
         ]
       },
       "add": "create-ixmap API_REFERENCE.md:135"
@@ -10176,7 +10176,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8956"
+          "ixmaps-gl.js:8967"
         ]
       },
       "add": "create-ixmap API_REFERENCE.md:116 (schema v1.2 has it under map.scaleParam; flat reads .options() keys indirectly)",
@@ -10245,7 +10245,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:11020"
+          "ixmaps-gl.js:11031"
         ]
       },
       "note": "default differs: flat keeps objects fixed unless \"dynamic\" (mapscript2.js 2844); ixmaps-gl defaults to \"dynamic\". Any other value, e.g. \"true\", is fixed in both"
@@ -11014,7 +11014,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8049"
+          "ixmaps-gl.js:8060"
         ]
       }
     },
@@ -11041,7 +11041,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8163"
+          "ixmaps-gl.js:8174"
         ]
       }
     },
@@ -11068,7 +11068,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8248"
+          "ixmaps-gl.js:8259"
         ]
       }
     },
@@ -11203,7 +11203,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8180"
+          "ixmaps-gl.js:8191"
         ]
       }
     },
@@ -11230,7 +11230,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8030"
+          "ixmaps-gl.js:8041"
         ]
       }
     },
@@ -11257,7 +11257,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8439"
+          "ixmaps-gl.js:8450"
         ]
       }
     },
@@ -11296,7 +11296,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8469"
+          "ixmaps-gl.js:8480"
         ]
       }
     },
@@ -11347,7 +11347,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8135"
+          "ixmaps-gl.js:8146"
         ]
       }
     },
@@ -11374,7 +11374,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8086"
+          "ixmaps-gl.js:8097"
         ]
       }
     },
@@ -11413,7 +11413,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8423"
+          "ixmaps-gl.js:8434"
         ]
       }
     },
@@ -11452,7 +11452,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8508"
+          "ixmaps-gl.js:8519"
         ]
       }
     },
@@ -11467,7 +11467,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8107"
+          "ixmaps-gl.js:8118"
         ]
       }
     },
@@ -11482,7 +11482,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8495"
+          "ixmaps-gl.js:8506"
         ]
       }
     },
@@ -11497,7 +11497,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8070"
+          "ixmaps-gl.js:8081"
         ]
       }
     },
@@ -11512,7 +11512,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8076"
+          "ixmaps-gl.js:8087"
         ]
       }
     },
@@ -11527,7 +11527,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8044"
+          "ixmaps-gl.js:8055"
         ]
       }
     },
@@ -11542,7 +11542,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8027"
+          "ixmaps-gl.js:8038"
         ]
       }
     },
@@ -11557,7 +11557,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8171"
+          "ixmaps-gl.js:8182"
         ]
       }
     },
@@ -11656,7 +11656,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8114"
+          "ixmaps-gl.js:8125"
         ]
       }
     },
@@ -11671,7 +11671,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8134"
+          "ixmaps-gl.js:8145"
         ]
       }
     },
@@ -11794,7 +11794,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8369"
+          "ixmaps-gl.js:8380"
         ]
       }
     },
@@ -11857,7 +11857,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:8410"
+          "ixmaps-gl.js:8421"
         ]
       }
     },
@@ -12119,7 +12119,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25796"
+          "ixmaps-gl.js:25828"
         ]
       }
     },
@@ -12133,7 +12133,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25796"
+          "ixmaps-gl.js:25828"
         ]
       }
     },
@@ -12476,7 +12476,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25819"
+          "ixmaps-gl.js:25851"
         ]
       }
     },
@@ -12663,7 +12663,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25796"
+          "ixmaps-gl.js:25828"
         ]
       }
     },
@@ -12726,7 +12726,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25364"
+          "ixmaps-gl.js:25396"
         ]
       }
     },
@@ -12769,7 +12769,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25383"
+          "ixmaps-gl.js:25415"
         ]
       }
     },
@@ -13498,7 +13498,7 @@
       "gl": {
         "status": "inert",
         "evidence": [
-          "ixmaps-gl.js:25809"
+          "ixmaps-gl.js:25841"
         ],
         "note": "ixmaps-gl accepts the call (a page's facet histogram hover) but filters no items yet"
       }
@@ -13543,7 +13543,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25798"
+          "ixmaps-gl.js:25830"
         ]
       }
     },
@@ -13597,7 +13597,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25798"
+          "ixmaps-gl.js:25830"
         ]
       }
     },
@@ -13610,7 +13610,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25798"
+          "ixmaps-gl.js:25830"
         ]
       }
     },
@@ -13623,7 +13623,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25813"
+          "ixmaps-gl.js:25845"
         ]
       }
     },
@@ -13767,7 +13767,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25849"
+          "ixmaps-gl.js:25881"
         ]
       }
     },
@@ -13810,7 +13810,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25814"
+          "ixmaps-gl.js:25846"
         ]
       }
     },
@@ -13873,7 +13873,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25797"
+          "ixmaps-gl.js:25829"
         ]
       }
     },
@@ -13937,7 +13937,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25803"
+          "ixmaps-gl.js:25835"
         ]
       }
     },
@@ -13950,7 +13950,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25796"
+          "ixmaps-gl.js:25828"
         ]
       }
     },
@@ -13963,7 +13963,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25824"
+          "ixmaps-gl.js:25856"
         ]
       }
     },
@@ -13976,7 +13976,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25805"
+          "ixmaps-gl.js:25837"
         ]
       }
     },
@@ -14010,7 +14010,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25803"
+          "ixmaps-gl.js:25835"
         ]
       }
     },
@@ -14103,7 +14103,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25842"
+          "ixmaps-gl.js:25874"
         ]
       }
     },
@@ -14116,7 +14116,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25863"
+          "ixmaps-gl.js:25895"
         ]
       }
     },
@@ -14129,7 +14129,7 @@
       "gl": {
         "status": "inert",
         "evidence": [
-          "ixmaps-gl.js:25810"
+          "ixmaps-gl.js:25842"
         ],
         "note": "ixmaps-gl accepts the call but highlights no items yet"
       }
@@ -14248,7 +14248,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25818"
+          "ixmaps-gl.js:25850"
         ]
       }
     },
@@ -14386,7 +14386,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25874"
+          "ixmaps-gl.js:25906"
         ]
       }
     },
@@ -14573,7 +14573,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25871"
+          "ixmaps-gl.js:25903"
         ]
       }
     },
@@ -14687,7 +14687,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25817"
+          "ixmaps-gl.js:25849"
         ]
       }
     },
@@ -14940,7 +14940,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25796"
+          "ixmaps-gl.js:25828"
         ]
       }
     },
@@ -15301,7 +15301,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25797"
+          "ixmaps-gl.js:25829"
         ]
       }
     },
@@ -15470,7 +15470,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25803"
+          "ixmaps-gl.js:25835"
         ]
       }
     },
@@ -15554,7 +15554,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25798"
+          "ixmaps-gl.js:25830"
         ]
       }
     },
@@ -15567,7 +15567,7 @@
       "gl": {
         "status": "inert",
         "evidence": [
-          "ixmaps-gl.js:25807"
+          "ixmaps-gl.js:25839"
         ],
         "note": "ixmaps-gl accepts the call but shows no message"
       }
@@ -15687,7 +15687,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25851"
+          "ixmaps-gl.js:25883"
         ]
       }
     },
@@ -15809,7 +15809,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25820"
+          "ixmaps-gl.js:25852"
         ]
       }
     },
@@ -15985,7 +15985,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25864"
+          "ixmaps-gl.js:25896"
         ]
       }
     },
@@ -16109,7 +16109,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25798"
+          "ixmaps-gl.js:25830"
         ]
       }
     },
@@ -16152,7 +16152,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25839"
+          "ixmaps-gl.js:25871"
         ]
       }
     },
@@ -16489,7 +16489,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25816"
+          "ixmaps-gl.js:25848"
         ]
       }
     },
@@ -16512,7 +16512,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25857"
+          "ixmaps-gl.js:25889"
         ]
       }
     },
@@ -16565,7 +16565,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25796"
+          "ixmaps-gl.js:25828"
         ]
       }
     },
@@ -16618,7 +16618,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25848"
+          "ixmaps-gl.js:25880"
         ]
       }
     },
@@ -16741,7 +16741,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25797"
+          "ixmaps-gl.js:25829"
         ]
       }
     },
@@ -16824,7 +16824,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25853"
+          "ixmaps-gl.js:25885"
         ]
       }
     },
@@ -16839,7 +16839,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25798"
+          "ixmaps-gl.js:25830"
         ]
       }
     },
@@ -16852,7 +16852,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25798"
+          "ixmaps-gl.js:25830"
         ]
       }
     },
@@ -16975,7 +16975,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25841"
+          "ixmaps-gl.js:25873"
         ]
       }
     },
@@ -16988,7 +16988,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25863"
+          "ixmaps-gl.js:25895"
         ]
       }
     },
@@ -17118,7 +17118,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25856"
+          "ixmaps-gl.js:25888"
         ]
       }
     },
@@ -17239,7 +17239,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25797"
+          "ixmaps-gl.js:25829"
         ]
       }
     },
@@ -17304,7 +17304,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25796"
+          "ixmaps-gl.js:25828"
         ]
       }
     },
@@ -17434,7 +17434,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25840"
+          "ixmaps-gl.js:25872"
         ]
       }
     },
@@ -17489,7 +17489,7 @@
       "gl": {
         "status": "impl",
         "evidence": [
-          "ixmaps-gl.js:25798"
+          "ixmaps-gl.js:25830"
         ]
       }
     },
@@ -17577,26 +17577,26 @@
   "glOnly": {
     "flags": {
       "DECLUTTERRIGHT": [
-        "ixmaps-gl.js:19773",
-        "ixmaps-gl.js:19961"
+        "ixmaps-gl.js:19805",
+        "ixmaps-gl.js:19993"
       ],
       "HEATMAP": [
         "ixmaps-gl.js:6338",
-        "ixmaps-gl.js:17902"
+        "ixmaps-gl.js:17934"
       ],
       "INFOBUBBLE": [
         "ixmaps-gl.js:6061",
-        "ixmaps-gl.js:17718",
-        "ixmaps-gl.js:17915"
+        "ixmaps-gl.js:17750",
+        "ixmaps-gl.js:17947"
       ],
       "KDE": [
         "ixmaps-gl.js:6338",
-        "ixmaps-gl.js:17900"
+        "ixmaps-gl.js:17932"
       ],
       "MLHEATMAP": [
         "ixmaps-gl.js:2771",
         "ixmaps-gl.js:6338",
-        "ixmaps-gl.js:17898"
+        "ixmaps-gl.js:17930"
       ],
       "MLPMTILES": [
         "ixmaps-gl.js:2677",
@@ -17604,44 +17604,44 @@
         "ixmaps-gl.js:7451"
       ],
       "NOICON": [
-        "ixmaps-gl.js:17927"
+        "ixmaps-gl.js:17959"
       ],
       "SPLINE": [
-        "ixmaps-gl.js:19309"
+        "ixmaps-gl.js:19341"
       ],
       "SYMBOLS": [
-        "ixmaps-gl.js:15749"
+        "ixmaps-gl.js:15760"
       ],
       "TREE": [
-        "ixmaps-gl.js:23663"
+        "ixmaps-gl.js:23695"
       ]
     },
     "styleKeys": {
       "alignmargin": [
-        "ixmaps-gl.js:24139"
+        "ixmaps-gl.js:24171"
       ],
       "archeight": [
-        "ixmaps-gl.js:23655"
+        "ixmaps-gl.js:23687"
       ],
       "bandwidth": [
-        "ixmaps-gl.js:20604"
+        "ixmaps-gl.js:20636"
       ],
       "bandwidthscale": [
-        "ixmaps-gl.js:20599"
+        "ixmaps-gl.js:20631"
       ],
       "bandwidthzoompow": [
-        "ixmaps-gl.js:20605"
+        "ixmaps-gl.js:20637"
       ],
       "bandwidthzoomref": [
-        "ixmaps-gl.js:20607"
+        "ixmaps-gl.js:20639"
       ],
       "bothinview": [
-        "ixmaps-gl.js:23750",
-        "ixmaps-gl.js:24014"
+        "ixmaps-gl.js:23782",
+        "ixmaps-gl.js:24046"
       ],
       "breaks": [
-        "ixmaps-gl.js:23974",
-        "ixmaps-gl.js:23980"
+        "ixmaps-gl.js:24006",
+        "ixmaps-gl.js:24012"
       ],
       "bubbleclose": [
         "ixmaps-gl.js:5828"
@@ -17651,55 +17651,55 @@
         "ixmaps-gl.js:6083"
       ],
       "bubblemax": [
-        "ixmaps-gl.js:11642"
+        "ixmaps-gl.js:11653"
       ],
       "bubbleoffset": [
-        "ixmaps-gl.js:11622"
+        "ixmaps-gl.js:11633"
       ],
       "bubblewidth": [
         "ixmaps-gl.js:5814"
       ],
       "dashcount": [
-        "ixmaps-gl.js:23825"
+        "ixmaps-gl.js:23857"
       ],
       "dashspeed": [
-        "ixmaps-gl.js:23911",
-        "ixmaps-gl.js:24106"
+        "ixmaps-gl.js:23943",
+        "ixmaps-gl.js:24138"
       ],
       "decimals": [
         "ixmaps-gl.js:6666"
       ],
       "depthaxis": [
-        "ixmaps-gl.js:17820"
-      ],
-      "depthdot": [
-        "ixmaps-gl.js:17820"
-      ],
-      "depthoffset": [
-        "ixmaps-gl.js:17749"
-      ],
-      "depthscale": [
-        "ixmaps-gl.js:17754"
-      ],
-      "depthstem": [
-        "ixmaps-gl.js:17820"
-      ],
-      "depthunit": [
-        "ixmaps-gl.js:17751",
-        "ixmaps-gl.js:17760",
         "ixmaps-gl.js:17852"
       ],
+      "depthdot": [
+        "ixmaps-gl.js:17852"
+      ],
+      "depthoffset": [
+        "ixmaps-gl.js:17781"
+      ],
+      "depthscale": [
+        "ixmaps-gl.js:17786"
+      ],
+      "depthstem": [
+        "ixmaps-gl.js:17852"
+      ],
+      "depthunit": [
+        "ixmaps-gl.js:17783",
+        "ixmaps-gl.js:17792",
+        "ixmaps-gl.js:17884"
+      ],
       "dopacitymin": [
-        "ixmaps-gl.js:21948"
+        "ixmaps-gl.js:21980"
       ],
       "dynamicscalepow": [
-        "ixmaps-gl.js:15771"
+        "ixmaps-gl.js:15782"
       ],
       "infobubble": [
-        "ixmaps-gl.js:17228"
+        "ixmaps-gl.js:17260"
       ],
       "intensity": [
-        "ixmaps-gl.js:20709",
+        "ixmaps-gl.js:20741",
         "ixmaps-gl.js:2582",
         "ixmaps-gl.js:2598"
       ],
@@ -17712,15 +17712,15 @@
         "ixmaps-gl.js:2248"
       ],
       "labelscale": [
-        "ixmaps-gl.js:18361"
+        "ixmaps-gl.js:18393"
       ],
       "lanes": [
-        "ixmaps-gl.js:23972"
+        "ixmaps-gl.js:24004"
       ],
       "layers": [
         "ixmaps-gl.js:5136",
         "ixmaps-gl.js:5137",
-        "ixmaps-gl.js:7839"
+        "ixmaps-gl.js:7850"
       ],
       "legendfilter": [
         "ixmaps-gl.js:6877"
@@ -17730,40 +17730,40 @@
         "ixmaps-gl.js:6391"
       ],
       "linecap": [
-        "ixmaps-gl.js:23909",
-        "ixmaps-gl.js:24104"
+        "ixmaps-gl.js:23941",
+        "ixmaps-gl.js:24136"
       ],
       "minlength": [
-        "ixmaps-gl.js:23749",
-        "ixmaps-gl.js:23959"
+        "ixmaps-gl.js:23781",
+        "ixmaps-gl.js:23991"
       ],
       "radiuspx": [
         "ixmaps-gl.js:2800",
-        "ixmaps-gl.js:20700"
+        "ixmaps-gl.js:20732"
       ],
       "textContent": [
         "ixmaps-gl.js:4835",
         "ixmaps-gl.js:4867",
-        "ixmaps-gl.js:25511"
+        "ixmaps-gl.js:25543"
       ],
       "threshold": [
-        "ixmaps-gl.js:20710"
+        "ixmaps-gl.js:20742"
       ],
       "tooltiptable": [
-        "ixmaps-gl.js:17467",
-        "ixmaps-gl.js:17490"
+        "ixmaps-gl.js:17499",
+        "ixmaps-gl.js:17522"
       ],
       "treebias": [
-        "ixmaps-gl.js:23974",
-        "ixmaps-gl.js:23977"
+        "ixmaps-gl.js:24006",
+        "ixmaps-gl.js:24009"
       ],
       "treebiasfar": [
-        "ixmaps-gl.js:23974",
-        "ixmaps-gl.js:23978"
+        "ixmaps-gl.js:24006",
+        "ixmaps-gl.js:24010"
       ],
       "twinbow": [
-        "ixmaps-gl.js:24010",
-        "ixmaps-gl.js:23973"
+        "ixmaps-gl.js:24042",
+        "ixmaps-gl.js:24005"
       ],
       "weightmax": [
         "ixmaps-gl.js:2527",
@@ -17772,22 +17772,22 @@
     },
     "metaKeys": {
       "infobubble": [
-        "ixmaps-gl.js:17228"
+        "ixmaps-gl.js:17260"
       ],
       "svgmaplayer": [
-        "ixmaps-gl.js:8498",
-        "ixmaps-gl.js:8609",
-        "ixmaps-gl.js:9415"
+        "ixmaps-gl.js:8509",
+        "ixmaps-gl.js:8620",
+        "ixmaps-gl.js:9426"
       ]
     },
     "mapOptions": {
       "legendmaxwidth": [
-        "ixmaps-gl.js:7726"
+        "ixmaps-gl.js:7737"
       ],
       "name": [
-        "ixmaps-gl.js:9479",
-        "ixmaps-gl.js:9626",
-        "ixmaps-gl.js:9711"
+        "ixmaps-gl.js:9490",
+        "ixmaps-gl.js:9637",
+        "ixmaps-gl.js:9722"
       ],
       "themetools": [
         "ixmaps-gl.js:6815"
@@ -17801,16 +17801,16 @@
         "ixmaps-gl.js:6140"
       ],
       "basemapgray": [
-        "ixmaps-gl.js:7862"
+        "ixmaps-gl.js:7873"
       ],
       "basemapwhite": [
-        "ixmaps-gl.js:7870"
+        "ixmaps-gl.js:7881"
       ],
       "camerahash": [
-        "ixmaps-gl.js:8014"
+        "ixmaps-gl.js:8025"
       ],
       "name": [
-        "ixmaps-gl.js:9734"
+        "ixmaps-gl.js:9745"
       ],
       "splash": [
         "ixmaps-gl.js:7302"
@@ -17827,37 +17827,37 @@
     },
     "runtimeApi": {
       "__formatValue": [
-        "ixmaps-gl.js:25802"
+        "ixmaps-gl.js:25834"
       ],
       "data.fShowFacetValues": [
-        "ixmaps-gl.js:25363"
+        "ixmaps-gl.js:25395"
       ],
       "embedMap": [
-        "ixmaps-gl.js:25860"
+        "ixmaps-gl.js:25892"
       ],
       "embeddedApi": [
-        "ixmaps-gl.js:25861"
+        "ixmaps-gl.js:25893"
       ],
       "embeddedSVG": [
-        "ixmaps-gl.js:25803"
+        "ixmaps-gl.js:25835"
       ],
       "glVersion": [
-        "ixmaps-gl.js:25867"
+        "ixmaps-gl.js:25899"
       ],
       "htmlgui_setMapTypeId": [
-        "ixmaps-gl.js:25862"
+        "ixmaps-gl.js:25894"
       ],
       "popupEdit": [
-        "ixmaps-gl.js:25865"
+        "ixmaps-gl.js:25897"
       ],
       "popupInfo": [
-        "ixmaps-gl.js:25865"
+        "ixmaps-gl.js:25897"
       ],
       "popupShare": [
-        "ixmaps-gl.js:25864"
+        "ixmaps-gl.js:25896"
       ],
       "validate": [
-        "ixmaps-gl.js:25876"
+        "ixmaps-gl.js:25908"
       ]
     },
     "dataKeys": {
@@ -17876,100 +17876,100 @@
     },
     "mapInstanceMethods": {
       "Layer": [
-        "ixmaps-gl.js:8463"
+        "ixmaps-gl.js:8474"
       ],
       "cameraOrbit": [
-        "ixmaps-gl.js:8034"
+        "ixmaps-gl.js:8045"
       ],
       "cameraPath": [
-        "ixmaps-gl.js:8033"
+        "ixmaps-gl.js:8044"
       ],
       "clearAllFacetFilters": [
-        "ixmaps-gl.js:8212"
+        "ixmaps-gl.js:8223"
       ],
       "clearFacetFilter": [
-        "ixmaps-gl.js:8208"
+        "ixmaps-gl.js:8219"
       ],
       "colorSweep": [
-        "ixmaps-gl.js:8159"
-      ],
-      "defineLayer": [
-        "ixmaps-gl.js:8402"
-      ],
-      "getActiveFacetFilters": [
-        "ixmaps-gl.js:8216"
-      ],
-      "getAttribution": [
-        "ixmaps-gl.js:8164"
-      ],
-      "getCamera": [
-        "ixmaps-gl.js:8035"
-      ],
-      "getCategoryColor": [
-        "ixmaps-gl.js:8376"
-      ],
-      "getFacets": [
-        "ixmaps-gl.js:8185"
-      ],
-      "getMapOptions": [
-        "ixmaps-gl.js:8156"
-      ],
-      "getMapTypeId": [
-        "ixmaps-gl.js:8154"
-      ],
-      "getValidationReport": [
-        "ixmaps-gl.js:8225"
-      ],
-      "map": [
-        "ixmaps-gl.js:8021"
-      ],
-      "onRedraw": [
-        "ixmaps-gl.js:8386"
-      ],
-      "overlay": [
-        "ixmaps-gl.js:8022"
-      ],
-      "pendingLoads": [
-        "ixmaps-gl.js:8029"
-      ],
-      "refresh": [
-        "ixmaps-gl.js:8390"
-      ],
-      "runtimes": [
-        "ixmaps-gl.js:8179"
-      ],
-      "setAttribution": [
-        "ixmaps-gl.js:8161"
-      ],
-      "setBasemapGray": [
-        "ixmaps-gl.js:8165"
-      ],
-      "setBasemapWhite": [
         "ixmaps-gl.js:8170"
       ],
+      "defineLayer": [
+        "ixmaps-gl.js:8413"
+      ],
+      "getActiveFacetFilters": [
+        "ixmaps-gl.js:8227"
+      ],
+      "getAttribution": [
+        "ixmaps-gl.js:8175"
+      ],
+      "getCamera": [
+        "ixmaps-gl.js:8046"
+      ],
+      "getCategoryColor": [
+        "ixmaps-gl.js:8387"
+      ],
+      "getFacets": [
+        "ixmaps-gl.js:8196"
+      ],
+      "getMapOptions": [
+        "ixmaps-gl.js:8167"
+      ],
+      "getMapTypeId": [
+        "ixmaps-gl.js:8165"
+      ],
+      "getValidationReport": [
+        "ixmaps-gl.js:8236"
+      ],
+      "map": [
+        "ixmaps-gl.js:8032"
+      ],
+      "onRedraw": [
+        "ixmaps-gl.js:8397"
+      ],
+      "overlay": [
+        "ixmaps-gl.js:8033"
+      ],
+      "pendingLoads": [
+        "ixmaps-gl.js:8040"
+      ],
+      "refresh": [
+        "ixmaps-gl.js:8401"
+      ],
+      "runtimes": [
+        "ixmaps-gl.js:8190"
+      ],
+      "setAttribution": [
+        "ixmaps-gl.js:8172"
+      ],
+      "setBasemapGray": [
+        "ixmaps-gl.js:8176"
+      ],
+      "setBasemapWhite": [
+        "ixmaps-gl.js:8181"
+      ],
       "setCamera": [
-        "ixmaps-gl.js:8038"
+        "ixmaps-gl.js:8049"
       ],
       "setFacetFilter": [
-        "ixmaps-gl.js:8204"
+        "ixmaps-gl.js:8215"
       ],
       "setLegend": [
-        "ixmaps-gl.js:8438"
+        "ixmaps-gl.js:8449"
       ],
       "setProjection": [
-        "ixmaps-gl.js:8144"
+        "ixmaps-gl.js:8155"
       ],
       "setSizeField": [
-        "ixmaps-gl.js:8220"
+        "ixmaps-gl.js:8231"
       ],
       "setThemeStyle": [
-        "ixmaps-gl.js:8226"
+        "ixmaps-gl.js:8237"
       ],
       "setThemeTimeFrame": [
-        "ixmaps-gl.js:8349"
+        "ixmaps-gl.js:8360"
       ],
       "setThemeVisible": [
-        "ixmaps-gl.js:8362"
+        "ixmaps-gl.js:8373"
       ]
     },
     "mapBuilderMethods": {
