@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { checkFile, checkJs } from '../src/check.mjs';
@@ -145,4 +146,18 @@ test('the gl flow tree TREE, the flow dash keys, kdeheight and dynamicscalepow: 
   const flat = checkFile(fx('gl_flows.html'));
   assert.deepEqual(errors(flat), [], 'flat: not errors (typos), only gl-only warnings');
   assert.deepEqual([...new Set(flat.findings.filter(f => f.code === 'gl-only').map(f => f.keyword))].sort(), words.slice().sort());
+});
+
+test('the gl depth / height binding and its style keys: valid for gl, gl-only for flat, typos still found', () => {
+  const words = ['depth', 'depthfield', 'height', 'heightfield', 'depthunit', 'depthscale', 'depthstem', 'depthdot', 'depthaxis', 'depthoffset'];
+  const gl = checkFile(fx('gl_depth.html'), { engine: 'gl' });
+  assert.deepEqual(gl.findings.filter(f => f.severity === 'error' || f.severity === 'warning'), [], `engine gl: ${codes(gl).join(', ')}`);
+  const flat = checkFile(fx('gl_depth.html'));
+  assert.deepEqual(errors(flat), [], 'flat: not errors (typos), only gl-only warnings');
+  assert.deepEqual([...new Set(flat.findings.filter(f => f.code === 'gl-only').map(f => f.keyword))].sort(), words.slice().sort());
+  const typos = checkJs('ixmaps.Map("m", {}).layer(ixmaps.layer("q").binding({ position: "lat|lon", dept: "km" }).type("CHART|DOT").style({ depthscal: 2 }));', { engine: 'gl' });
+  assert.deepEqual(errors(typos).length, 2, codes(typos).join(', '));
+  // gl-only: they carry no flat target, so gl's generated flat alias table does not take them up
+  const g = JSON.parse(fs.readFileSync(new URL('../grammar/grammar.json', import.meta.url), 'utf8'));
+  for (const w of words) assert.ok(!(g.bindingKeys[w] && g.bindingKeys[w].target), w);
 });

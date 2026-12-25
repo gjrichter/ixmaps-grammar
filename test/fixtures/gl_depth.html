@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><body><div id="map"></div><script>
+ixmaps.Map("map", { mapType: "white" })
+  .layer(ixmaps.layer("q").binding({ position: "lat|lon", size: "mag", depth: "km" }).type("CHART|BUBBLE|SIZE").style({ depthunit: "km", depthscale: 2, depthstem: true, depthdot: true, depthaxis: true, depthoffset: 10, normalsizevalue: 7 }))
+  .layer(ixmaps.layer("f").binding({ position: "lat|lon", depthfield: "km" }).type("CHART|DOT"))
+  .layer(ixmaps.layer("g").binding({ position: "lat|lon", heightfield: "m" }).type("CHART|DOT"))
+  .layer(ixmaps.layer("s").binding({ position: "lat|lon" }).type("CHART|DOT").style({ depthfield: "km" }))
+  .layer(ixmaps.layer("z").binding({ position: "lat|lon" }).type("CHART|DOT").style({ heightfield: "m" }))
+  .layer(ixmaps.layer("h").binding({ position: "lat|lon", height: "m" }).type("CHART|DOT").style({ depthunit: "m" }));
+</script></body></html>

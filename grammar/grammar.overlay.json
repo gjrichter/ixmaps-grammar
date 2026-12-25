@@ -43,7 +43,21 @@
       "dashgap": "ixmaps-gl flow dashes: the gap between the dashes, same units as dashlength; unset a short gap",
       "dashunits": "ixmaps-gl flow dashes: \"width\" (stroke widths, default when dashlength or dashgap is set) or \"px\"",
       "dashspeed": "ixmaps-gl flow dashes: seconds of one dash cycle (default 2)",
-      "dynamicscalepow": "ixmaps-gl: the dynamic object scaling exponent of this theme only (flat has it as the map option dynamicScalePow)"
+      "dynamicscalepow": "ixmaps-gl: the dynamic object scaling exponent of this theme only (flat has it as the map option dynamicScalePow)",
+      "depthfield": "ixmaps-gl: the same as .binding({depth})",
+      "heightfield": "ixmaps-gl: the same as .binding({height})",
+      "depthunit": "ixmaps-gl depth / height / depthoffset: the unit of the values, \"km\" (default) or \"m\"",
+      "depthscale": "ixmaps-gl depth / height: vertical exaggeration (default 1); 0 draws the theme flat, as if unbound",
+      "depthstem": "ixmaps-gl depth / height: a line from each symbol to the surface",
+      "depthdot": "ixmaps-gl depth / height: a dot at each symbol's surface point",
+      "depthaxis": "ixmaps-gl depth / height: a depth scale at the south-west corner of the items in view",
+      "depthoffset": "ixmaps-gl: lifts the whole theme (any type) by this height in depthunit, not exaggerated by depthscale; not on the globe"
+    },
+    "bindingKeys": {
+      "depth": "ixmaps-gl: a numeric field, positive down, that draws DOT and CHART|SYMBOL/BUBBLE items below the surface (not with AGGREGATE, not on the globe); wins over height",
+      "depthfield": "ixmaps-gl: the same as depth",
+      "height": "ixmaps-gl: a numeric field, positive up, that draws DOT and CHART|SYMBOL/BUBBLE items above the surface (not with AGGREGATE, not on the globe)",
+      "heightfield": "ixmaps-gl: the same as height"
     },
     "flags": {
       "SPLINE": "ixmaps-gl PLOT curve smoothing",
