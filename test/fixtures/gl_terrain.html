@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><body><div id="map"></div><script>
+ixmaps.Map("map", { mapType: "white" })
+  .options({ terrain: 1.5, hillshade: 0.3, basemapgray: true, basemapwhite: 0.2 })
+  .layer(ixmaps.layer("b").data({ type: "pmtiles", url: "buildings.pmtiles", layer: "buildings", maxzoom: 14 })
+    .binding({ geo: "geometry", value: "subtype", height: "height" }).type("FEATURE|CHOROPLETH|CATEGORICAL").style({ depthunit: "m" }));
+</script></body></html>

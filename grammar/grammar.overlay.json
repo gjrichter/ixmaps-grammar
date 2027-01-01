@@ -56,7 +56,7 @@
     "bindingKeys": {
       "depth": "ixmaps-gl: a numeric field, positive down, that draws DOT and CHART|SYMBOL/BUBBLE items below the surface (not with AGGREGATE, not on the globe); wins over height",
       "depthfield": "ixmaps-gl: the same as depth",
-      "height": "ixmaps-gl: a numeric field, positive up, that draws DOT and CHART|SYMBOL/BUBBLE items above the surface (not with AGGREGATE, not on the globe)",
+      "height": "ixmaps-gl: a numeric field, positive up, that draws DOT and CHART|SYMBOL/BUBBLE items above the surface and extrudes CHOROPLETH polygons, type \"pmtiles\" included (not with AGGREGATE, not on the globe)",
       "heightfield": "ixmaps-gl: the same as height"
     },
     "flags": {
@@ -75,6 +75,10 @@
       "pitch": "ixmaps-gl: the initial tilt in degrees (0-85; raises MapLibre's maxPitch); .view({pitch}) wins",
       "bearing": "ixmaps-gl: the initial rotation in degrees; .view({bearing}) wins",
       "camerahash": "ixmaps-gl: true (or a hash key) keeps the camera in the URL hash, #cam=lat,lng,zoom,pitch,bearing; read at build (wins over view) and on hashchange, written on moveend; off by default",
+      "terrain": "ixmaps-gl: 3D terrain under the map, with a hillshade; true is an exaggeration of 1.5, a number the exaggeration, false off (default). The basemap and native PMTiles themes lie on it, point symbols stand on it, other polygons and lines stay at sea level; not on Equal Earth or Winkel maps",
+      "hillshade": "ixmaps-gl: strength 0-1 of the relief shading; 0.45 with terrain, false for none; also works without terrain",
+      "basemapgray": "ixmaps-gl: true draws the basemap in gray, themes keep their colors",
+      "basemapwhite": "ixmaps-gl: 0-0.95, a contrast boost that whitens the basemap's light areas (true is 0.3); after basemapgray when both are set",
       "splash": "ixmaps-gl: false disables the loading splash",
       "splashText": "ixmaps-gl: loading splash text",
       "validate": "ixmaps-gl: opt-in grammar validation (true, or a validator module URL)",
@@ -84,7 +88,12 @@
     },
     "dataKeys": {
       "urls": "ixmaps-gl: several CSV urls concatenated",
-      "remap": "ixmaps-gl: per-field value remapping at load"
+      "remap": "ixmaps-gl: per-field value remapping at load",
+      "layer": "ixmaps-gl type \"pmtiles\": the vector layer inside the tiles (required)",
+      "maxzoom": "ixmaps-gl type \"pmtiles\": the deepest tile zoom to ask for, when the archive's last zoom is incomplete"
+    },
+    "dataTypes": {
+      "pmtiles": "ixmaps-gl: a PMTiles vector archive (data.url) drawn by MapLibre, FEATURE and CATEGORICAL polygons; with .binding({height}) as 3D blocks"
     },
     "mapInstanceMethods": {
       "clearAllFacetFilters": "ixmaps-gl facet API",

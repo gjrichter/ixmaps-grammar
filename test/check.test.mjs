@@ -161,3 +161,15 @@ test('the gl depth / height binding and its style keys: valid for gl, gl-only fo
   const g = JSON.parse(fs.readFileSync(new URL('../grammar/grammar.json', import.meta.url), 'utf8'));
   for (const w of words) assert.ok(!(g.bindingKeys[w] && g.bindingKeys[w].target), w);
 });
+
+test('the gl terrain, hillshade and basemap look options and PMTiles data: valid for gl, gl-only for flat, typos still found', () => {
+  const words = ['terrain', 'hillshade', 'basemapgray', 'basemapwhite', 'pmtiles', 'layer', 'maxzoom'];
+  const gl = checkFile(fx('gl_terrain.html'), { engine: 'gl' });
+  assert.deepEqual(gl.findings.filter(f => f.severity === 'error' || f.severity === 'warning'), [], `engine gl: ${codes(gl).join(', ')}`);
+  const flat = checkFile(fx('gl_terrain.html'));
+  assert.deepEqual(errors(flat), [], 'flat: not errors (typos), only gl-only warnings');
+  const glOnly = new Set(flat.findings.filter(f => f.code === 'gl-only').map(f => f.keyword));
+  for (const w of words) assert.ok(glOnly.has(w), w);
+  const typos = checkJs('ixmaps.Map("m", {}).options({ terain: true, hillshde: 0.3 });', { engine: 'gl' });
+  assert.equal(errors(typos).length, 2, codes(typos).join(', '));
+});
